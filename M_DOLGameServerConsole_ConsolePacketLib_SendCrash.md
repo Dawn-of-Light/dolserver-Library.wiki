@@ -1,0 +1,51 @@
+# ConsolePacketLib.SendCrash Method 
+ 
+
+\[Missing <summary> documentation for "M:DOLGameServerConsole.ConsolePacketLib.SendCrash(System.String)"\]
+
+**Namespace:**&nbsp;<a href="N_DOLGameServerConsole">DOLGameServerConsole</a><br />**Assembly:**&nbsp;DOLServer (in DOLServer.exe) Version: 1.9.7.18698
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void SendCrash(
+	string str
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub SendCrash ( 
+	str As String
+)
+```
+
+**C++**<br />
+``` C++
+public:
+virtual void SendCrash(
+	String^ str
+) sealed
+```
+
+**F#**<br />
+``` F#
+abstract SendCrash : 
+        str : string -> unit 
+override SendCrash : 
+        str : string -> unit 
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>str</dt><dd>Type: System.String<br />\[Missing <param name="str"/> documentation for "M:DOLGameServerConsole.ConsolePacketLib.SendCrash(System.String)"\]</dd></dl>
+
+#### Implements
+<a href="M_DOL_GS_PacketHandler_IPacketLib_SendCrash">IPacketLib.SendCrash(String)</a><br />
+
+## See Also
+
+
+#### Reference
+<a href="T_DOLGameServerConsole_ConsolePacketLib">ConsolePacketLib Class</a><br /><a href="N_DOLGameServerConsole">DOLGameServerConsole Namespace</a><br />

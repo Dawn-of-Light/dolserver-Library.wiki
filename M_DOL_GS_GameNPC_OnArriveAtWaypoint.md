@@ -1,0 +1,55 @@
+# GameNPC.OnArriveAtWaypoint Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.GameNPC.OnArriveAtWaypoint(DOL.Events.DOLEvent,System.Object,System.EventArgs)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected void OnArriveAtWaypoint(
+	DOLEvent e,
+	Object n,
+	EventArgs args
+)
+```
+
+**VB**<br />
+``` VB
+Protected Sub OnArriveAtWaypoint ( 
+	e As DOLEvent,
+	n As Object,
+	args As EventArgs
+)
+```
+
+**C++**<br />
+``` C++
+protected:
+void OnArriveAtWaypoint(
+	DOLEvent^ e, 
+	Object^ n, 
+	EventArgs^ args
+)
+```
+
+**F#**<br />
+``` F#
+member OnArriveAtWaypoint : 
+        e : DOLEvent * 
+        n : Object * 
+        args : EventArgs -> unit 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>e</dt><dd>Type: <a href="T_DOL_Events_DOLEvent">DOL.Events.DOLEvent</a><br />\[Missing <param name="e"/> documentation for "M:DOL.GS.GameNPC.OnArriveAtWaypoint(DOL.Events.DOLEvent,System.Object,System.EventArgs)"\]</dd><dt>n</dt><dd>Type: System.Object<br />\[Missing <param name="n"/> documentation for "M:DOL.GS.GameNPC.OnArriveAtWaypoint(DOL.Events.DOLEvent,System.Object,System.EventArgs)"\]</dd><dt>args</dt><dd>Type: System.EventArgs<br />\[Missing <param name="args"/> documentation for "M:DOL.GS.GameNPC.OnArriveAtWaypoint(DOL.Events.DOLEvent,System.Object,System.EventArgs)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_GameNPC">GameNPC Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

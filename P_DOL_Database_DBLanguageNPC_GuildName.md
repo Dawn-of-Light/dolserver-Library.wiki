@@ -1,0 +1,49 @@
+# DBLanguageNPC.GuildName Property 
+ 
+
+\[Missing <summary> documentation for "P:DOL.Database.DBLanguageNPC.GuildName"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_Database">DOL.Database</a><br />**Assembly:**&nbsp;DOLDatabase (in DOLDatabase.dll) Version: 1.9.7.18691
+
+## Syntax
+
+**C#**<br />
+``` C#
+[DataElement(AllowDbNull = true)]
+public string GuildName { get; set; }
+```
+
+**VB**<br />
+``` VB
+<DataElement(AllowDbNull := true)>
+Public Property GuildName As String
+	Get
+	Set
+```
+
+**C++**<br />
+``` C++
+public:
+[DataElement(AllowDbNull = true)]
+property String^ GuildName {
+	String^ get ();
+	void set (String^ value);
+}
+```
+
+**F#**<br />
+``` F#
+[<DataElement(AllowDbNull = true)>]
+member GuildName : string with get, set
+
+```
+
+
+#### Property Value
+Type: String
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_Database_DBLanguageNPC">DBLanguageNPC Class</a><br /><a href="N_DOL_Database">DOL.Database Namespace</a><br />

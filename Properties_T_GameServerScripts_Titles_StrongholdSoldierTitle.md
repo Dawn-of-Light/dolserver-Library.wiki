@@ -1,0 +1,15 @@
+# StrongholdSoldierTitle Properties
+ 
+
+The <a href="T_GameServerScripts_Titles_StrongholdSoldierTitle">StrongholdSoldierTitle</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_GameServerScripts_Titles_StrongholdSoldierTitle_DescriptionValue">DescriptionValue</a></td><td> (Overrides <a href="P_GameServerScripts_Titles_NoGenderGenericEventPlayerTitle_DescriptionValue">NoGenderGenericEventPlayerTitle.DescriptionValue</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GameServerScripts_Titles_StrongholdSoldierTitle_Event">Event</a></td><td> (Overrides <a href="P_DOL_GS_PlayerTitles_EventPlayerTitle_Event">EventPlayerTitle.Event</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_GameServerScripts_Titles_NoGenderGenericEventPlayerTitle_GenericNames">GenericNames</a></td><td> (Inherited from <a href="T_GameServerScripts_Titles_NoGenderGenericEventPlayerTitle">NoGenderGenericEventPlayerTitle</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_GameServerScripts_Titles_StrongholdSoldierTitle_SuitableMethod">SuitableMethod</a></td><td> (Overrides <a href="P_GameServerScripts_Titles_GenericEventPlayerTitle_SuitableMethod">GenericEventPlayerTitle.SuitableMethod</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_GameServerScripts_Titles_TranslatedNoGenderGenericEventPlayerTitle_Translate">Translate</a></td><td> (Inherited from <a href="T_GameServerScripts_Titles_TranslatedNoGenderGenericEventPlayerTitle">TranslatedNoGenderGenericEventPlayerTitle</a>.)</td></tr></table>&nbsp;
+<a href="#strongholdsoldiertitle-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GameServerScripts_Titles_StrongholdSoldierTitle">StrongholdSoldierTitle Class</a><br /><a href="N_GameServerScripts_Titles">GameServerScripts.Titles Namespace</a><br />

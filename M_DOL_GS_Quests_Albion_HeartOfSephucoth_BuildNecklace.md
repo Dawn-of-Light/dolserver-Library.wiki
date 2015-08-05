@@ -1,0 +1,51 @@
+# HeartOfSephucoth.BuildNecklace Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Quests.Albion.HeartOfSephucoth.BuildNecklace(DOL.GS.RegionTimer)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Quests_Albion">DOL.GS.Quests.Albion</a><br />**Assembly:**&nbsp;GameServerScripts (in GameServerScripts.dll) Version: 1.9.7.18698
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected virtual int BuildNecklace(
+	RegionTimer callingTimer
+)
+```
+
+**VB**<br />
+``` VB
+Protected Overridable Function BuildNecklace ( 
+	callingTimer As RegionTimer
+) As Integer
+```
+
+**C++**<br />
+``` C++
+protected:
+virtual int BuildNecklace(
+	RegionTimer^ callingTimer
+)
+```
+
+**F#**<br />
+``` F#
+abstract BuildNecklace : 
+        callingTimer : RegionTimer -> int 
+override BuildNecklace : 
+        callingTimer : RegionTimer -> int 
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>callingTimer</dt><dd>Type: <a href="T_DOL_GS_RegionTimer">DOL.GS.RegionTimer</a><br />\[Missing <param name="callingTimer"/> documentation for "M:DOL.GS.Quests.Albion.HeartOfSephucoth.BuildNecklace(DOL.GS.RegionTimer)"\]</dd></dl>
+
+#### Return Value
+Type: Int32<br />\[Missing <returns> documentation for "M:DOL.GS.Quests.Albion.HeartOfSephucoth.BuildNecklace(DOL.GS.RegionTimer)"\]
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Quests_Albion_HeartOfSephucoth">HeartOfSephucoth Class</a><br /><a href="N_DOL_GS_Quests_Albion">DOL.GS.Quests.Albion Namespace</a><br />

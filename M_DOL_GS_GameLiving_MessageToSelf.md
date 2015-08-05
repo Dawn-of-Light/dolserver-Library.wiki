@@ -1,0 +1,53 @@
+# GameLiving.MessageToSelf Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.GameLiving.MessageToSelf(System.String,DOL.GS.PacketHandler.eChatType)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public virtual void MessageToSelf(
+	string message,
+	eChatType chatType
+)
+```
+
+**VB**<br />
+``` VB
+Public Overridable Sub MessageToSelf ( 
+	message As String,
+	chatType As eChatType
+)
+```
+
+**C++**<br />
+``` C++
+public:
+virtual void MessageToSelf(
+	String^ message, 
+	eChatType chatType
+)
+```
+
+**F#**<br />
+``` F#
+abstract MessageToSelf : 
+        message : string * 
+        chatType : eChatType -> unit 
+override MessageToSelf : 
+        message : string * 
+        chatType : eChatType -> unit 
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>message</dt><dd>Type: System.String<br />\[Missing <param name="message"/> documentation for "M:DOL.GS.GameLiving.MessageToSelf(System.String,DOL.GS.PacketHandler.eChatType)"\]</dd><dt>chatType</dt><dd>Type: <a href="T_DOL_GS_PacketHandler_eChatType">DOL.GS.PacketHandler.eChatType</a><br />\[Missing <param name="chatType"/> documentation for "M:DOL.GS.GameLiving.MessageToSelf(System.String,DOL.GS.PacketHandler.eChatType)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_GameLiving">GameLiving Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

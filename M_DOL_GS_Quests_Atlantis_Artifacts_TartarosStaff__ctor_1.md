@@ -1,0 +1,46 @@
+# TartarosStaff Constructor (GamePlayer)
+ 
+
+Initializes a new instance of the <a href="T_DOL_GS_Quests_Atlantis_Artifacts_TartarosStaff">TartarosStaff</a> class
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Quests_Atlantis_Artifacts">DOL.GS.Quests.Atlantis.Artifacts</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public TartarosStaff(
+	GamePlayer questingPlayer
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub New ( 
+	questingPlayer As GamePlayer
+)
+```
+
+**C++**<br />
+``` C++
+public:
+TartarosStaff(
+	GamePlayer^ questingPlayer
+)
+```
+
+**F#**<br />
+``` F#
+new : 
+        questingPlayer : GamePlayer -> TartarosStaff
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>questingPlayer</dt><dd>Type: <a href="T_DOL_GS_GamePlayer">DOL.GS.GamePlayer</a><br />\[Missing <param name="questingPlayer"/> documentation for "M:DOL.GS.Quests.Atlantis.Artifacts.TartarosStaff.#ctor(DOL.GS.GamePlayer)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Quests_Atlantis_Artifacts_TartarosStaff">TartarosStaff Class</a><br /><a href="Overload_DOL_GS_Quests_Atlantis_Artifacts_TartarosStaff__ctor">TartarosStaff Overload</a><br /><a href="N_DOL_GS_Quests_Atlantis_Artifacts">DOL.GS.Quests.Atlantis.Artifacts Namespace</a><br />

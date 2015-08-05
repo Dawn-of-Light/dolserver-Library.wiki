@@ -1,0 +1,11 @@
+# DOL.GS.ServerRules Namespace
+ 
+
+\[Missing <summary> documentation for "N:DOL.GS.ServerRules"\]
+
+
+## Classes
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_AbstractServerRules">AbstractServerRules</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_AdventureWingJumpPoint">AdventureWingJumpPoint</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_BalbansBreachJumpPoint">BalbansBreachJumpPoint</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_DFEnterJumpPoint">DFEnterJumpPoint</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_InstanceDoorJumpPoint">InstanceDoorJumpPoint</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_NergalsBreachJumpPoint">NergalsBreachJumpPoint</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_NormalServerRules">NormalServerRules</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_PvEServerRules">PvEServerRules</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_PvPServerRules">PvPServerRules</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_ServerRulesAttribute">ServerRulesAttribute</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DOL_GS_ServerRules_TaskDungeonJumpPoint">TaskDungeonJumpPoint</a></td><td /></tr></table>
+
+## Interfaces
+&nbsp;<table><tr><th></th><th>Interface</th><th>Description</th></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_DOL_GS_ServerRules_IJumpPointHandler">IJumpPointHandler</a></td><td /></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_DOL_GS_ServerRules_IServerRules">IServerRules</a></td><td /></tr></table>&nbsp;

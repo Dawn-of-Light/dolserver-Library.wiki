@@ -1,0 +1,51 @@
+# MobCommandHandler.load Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Commands.MobCommandHandler.load(DOL.GS.GameClient,System.String[])"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Commands">DOL.GS.Commands</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+private void load(
+	GameClient client,
+	string[] args
+)
+```
+
+**VB**<br />
+``` VB
+Private Sub load ( 
+	client As GameClient,
+	args As String()
+)
+```
+
+**C++**<br />
+``` C++
+private:
+void load(
+	GameClient^ client, 
+	array<String^>^ args
+)
+```
+
+**F#**<br />
+``` F#
+private member load : 
+        client : GameClient * 
+        args : string[] -> unit 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>client</dt><dd>Type: <a href="T_DOL_GS_GameClient">DOL.GS.GameClient</a><br />\[Missing <param name="client"/> documentation for "M:DOL.GS.Commands.MobCommandHandler.load(DOL.GS.GameClient,System.String[])"\]</dd><dt>args</dt><dd>Type: System.String[]<br />\[Missing <param name="args"/> documentation for "M:DOL.GS.Commands.MobCommandHandler.load(DOL.GS.GameClient,System.String[])"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Commands_MobCommandHandler">MobCommandHandler Class</a><br /><a href="N_DOL_GS_Commands">DOL.GS.Commands Namespace</a><br />

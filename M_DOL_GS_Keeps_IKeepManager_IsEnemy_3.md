@@ -1,0 +1,53 @@
+# IKeepManager.IsEnemy Method (GameKeepDoor, GamePlayer)
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Keeps.IKeepManager.IsEnemy(DOL.GS.Keeps.GameKeepDoor,DOL.GS.GamePlayer)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Keeps">DOL.GS.Keeps</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+bool IsEnemy(
+	GameKeepDoor checker,
+	GamePlayer target
+)
+```
+
+**VB**<br />
+``` VB
+Function IsEnemy ( 
+	checker As GameKeepDoor,
+	target As GamePlayer
+) As Boolean
+```
+
+**C++**<br />
+``` C++
+bool IsEnemy(
+	GameKeepDoor^ checker, 
+	GamePlayer^ target
+)
+```
+
+**F#**<br />
+``` F#
+abstract IsEnemy : 
+        checker : GameKeepDoor * 
+        target : GamePlayer -> bool 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>checker</dt><dd>Type: <a href="T_DOL_GS_Keeps_GameKeepDoor">DOL.GS.Keeps.GameKeepDoor</a><br />\[Missing <param name="checker"/> documentation for "M:DOL.GS.Keeps.IKeepManager.IsEnemy(DOL.GS.Keeps.GameKeepDoor,DOL.GS.GamePlayer)"\]</dd><dt>target</dt><dd>Type: <a href="T_DOL_GS_GamePlayer">DOL.GS.GamePlayer</a><br />\[Missing <param name="target"/> documentation for "M:DOL.GS.Keeps.IKeepManager.IsEnemy(DOL.GS.Keeps.GameKeepDoor,DOL.GS.GamePlayer)"\]</dd></dl>
+
+#### Return Value
+Type: Boolean<br />\[Missing <returns> documentation for "M:DOL.GS.Keeps.IKeepManager.IsEnemy(DOL.GS.Keeps.GameKeepDoor,DOL.GS.GamePlayer)"\]
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Keeps_IKeepManager">IKeepManager Interface</a><br /><a href="Overload_DOL_GS_Keeps_IKeepManager_IsEnemy">IsEnemy Overload</a><br /><a href="N_DOL_GS_Keeps">DOL.GS.Keeps Namespace</a><br />

@@ -1,0 +1,47 @@
+# Properties.LOG_INVENTORY_QUEST Field
+ 
+
+\[Missing <summary> documentation for "F:DOL.GS.ServerProperties.Properties.LOG_INVENTORY_QUEST"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_ServerProperties">DOL.GS.ServerProperties</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+[ServerPropertyAttribute("log", "log_inventory_quest", "Enable quest logging in inventory log (log_inventory must be enabled)", 
+	true)]
+public static bool LOG_INVENTORY_QUEST
+```
+
+**VB**<br />
+``` VB
+<ServerPropertyAttribute("log", "log_inventory_quest", "Enable quest logging in inventory log (log_inventory must be enabled)", 
+	true)>
+Public Shared LOG_INVENTORY_QUEST As Boolean
+```
+
+**C++**<br />
+``` C++
+public:
+[ServerPropertyAttribute(L"log", L"log_inventory_quest", L"Enable quest logging in inventory log (log_inventory must be enabled)", 
+	true)]
+static bool LOG_INVENTORY_QUEST
+```
+
+**F#**<br />
+``` F#
+[<ServerPropertyAttribute("log", "log_inventory_quest", "Enable quest logging in inventory log (log_inventory must be enabled)", 
+	true)>]
+static val mutable LOG_INVENTORY_QUEST: bool
+```
+
+
+#### Field Value
+Type: Boolean
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_ServerProperties_Properties">Properties Class</a><br /><a href="N_DOL_GS_ServerProperties">DOL.GS.ServerProperties Namespace</a><br />

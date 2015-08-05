@@ -1,0 +1,51 @@
+# RealmAbility.CheckRequirement Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.RealmAbilities.RealmAbility.CheckRequirement(DOL.GS.GamePlayer)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_RealmAbilities">DOL.GS.RealmAbilities</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public virtual bool CheckRequirement(
+	GamePlayer player
+)
+```
+
+**VB**<br />
+``` VB
+Public Overridable Function CheckRequirement ( 
+	player As GamePlayer
+) As Boolean
+```
+
+**C++**<br />
+``` C++
+public:
+virtual bool CheckRequirement(
+	GamePlayer^ player
+)
+```
+
+**F#**<br />
+``` F#
+abstract CheckRequirement : 
+        player : GamePlayer -> bool 
+override CheckRequirement : 
+        player : GamePlayer -> bool 
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>player</dt><dd>Type: <a href="T_DOL_GS_GamePlayer">DOL.GS.GamePlayer</a><br />\[Missing <param name="player"/> documentation for "M:DOL.GS.RealmAbilities.RealmAbility.CheckRequirement(DOL.GS.GamePlayer)"\]</dd></dl>
+
+#### Return Value
+Type: Boolean<br />\[Missing <returns> documentation for "M:DOL.GS.RealmAbilities.RealmAbility.CheckRequirement(DOL.GS.GamePlayer)"\]
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_RealmAbilities_RealmAbility">RealmAbility Class</a><br /><a href="N_DOL_GS_RealmAbilities">DOL.GS.RealmAbilities Namespace</a><br />

@@ -1,0 +1,59 @@
+# PropertyCalculator Class
+ 
+
+\[Missing <summary> documentation for "T:DOL.GS.PropertyCalc.PropertyCalculator"\]
+
+
+## Inheritance Hierarchy
+System.Object<br />&nbsp;&nbsp;DOL.GS.PropertyCalc.PropertyCalculator<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="#inheritance-hierarchy" />
+**Namespace:**&nbsp;<a href="N_DOL_GS_PropertyCalc">DOL.GS.PropertyCalc</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public class PropertyCalculator : IPropertyCalculator
+```
+
+**VB**<br />
+``` VB
+Public Class PropertyCalculator
+	Implements IPropertyCalculator
+```
+
+**C++**<br />
+``` C++
+public ref class PropertyCalculator : IPropertyCalculator
+```
+
+**F#**<br />
+``` F#
+type PropertyCalculator =  
+    class
+        interface IPropertyCalculator
+    end
+```
+
+The PropertyCalculator type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="M_DOL_GS_PropertyCalc_PropertyCalculator__cctor">PropertyCalculator</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_PropertyCalc_PropertyCalculator__ctor">PropertyCalculator</a></td><td>
+Initializes a new instance of the PropertyCalculator class</td></tr></table>&nbsp;
+<a href="#propertycalculator-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_PropertyCalc_PropertyCalculator_CalcValue">CalcValue</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_PropertyCalc_PropertyCalculator_CalcValueBase">CalcValueBase</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_PropertyCalc_PropertyCalculator_CalcValueFromBuffs">CalcValueFromBuffs</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_PropertyCalc_PropertyCalculator_CalcValueFromItems">CalcValueFromItems</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>ToString</td><td> (Inherited from Object.)</td></tr></table>&nbsp;
+<a href="#propertycalculator-class">Back to Top</a>
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_PropertyCalc_PropertyCalculator_log">log</a></td><td /></tr></table>&nbsp;
+<a href="#propertycalculator-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_DOL_GS_PropertyCalc">DOL.GS.PropertyCalc Namespace</a><br />
+
+## Inheritance HierarchySystem.Object<br />&nbsp;&nbsp;DOL.GS.PropertyCalc.PropertyCalculator<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ArcaneSyphonCalculator">DOL.GS.PropertyCalc.ArcaneSyphonCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ArcheryRangePercentCalculator">DOL.GS.PropertyCalc.ArcheryRangePercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ArcherySpeedPercentCalculator">DOL.GS.PropertyCalc.ArcherySpeedPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ArmorAbsorptionCalculator">DOL.GS.PropertyCalc.ArmorAbsorptionCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ArmorFactorCalculator">DOL.GS.PropertyCalc.ArmorFactorCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_BlockChanceCalculator">DOL.GS.PropertyCalc.BlockChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_BountyPointsCalculator">DOL.GS.PropertyCalc.BountyPointsCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_BuffEffectivenessPercentCalculator">DOL.GS.PropertyCalc.BuffEffectivenessPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ConversionPercentCalculator">DOL.GS.PropertyCalc.ConversionPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_CriticalArcheryHitChanceCalculator">DOL.GS.PropertyCalc.CriticalArcheryHitChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_CriticalHealHitChanceCalculator">DOL.GS.PropertyCalc.CriticalHealHitChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_CriticalMeleeHitChanceCalculator">DOL.GS.PropertyCalc.CriticalMeleeHitChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_CriticalSpellHitChanceCalculator">DOL.GS.PropertyCalc.CriticalSpellHitChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_DebuffEffectivnessPercentCalculator">DOL.GS.PropertyCalc.DebuffEffectivnessPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_DPSCalculator">DOL.GS.PropertyCalc.DPSCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_EnduranceRegenerationRateCalculator">DOL.GS.PropertyCalc.EnduranceRegenerationRateCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_EvadeChanceCalculator">DOL.GS.PropertyCalc.EvadeChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ExtraHPPercentCalculator">DOL.GS.PropertyCalc.ExtraHPPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_FatigueCalculator">DOL.GS.PropertyCalc.FatigueCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_FatigueConsumptionPercentCalculator">DOL.GS.PropertyCalc.FatigueConsumptionPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_FocusLevelCalculator">DOL.GS.PropertyCalc.FocusLevelCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_FumbleChanceCalculator">DOL.GS.PropertyCalc.FumbleChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_HealingEffectivenessPercentCalculator">DOL.GS.PropertyCalc.HealingEffectivenessPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_HealthRegenerationRateCalculator">DOL.GS.PropertyCalc.HealthRegenerationRateCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_KeepDamagePercentCalculator">DOL.GS.PropertyCalc.KeepDamagePercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_LivingEffectiveLevelCalculator">DOL.GS.PropertyCalc.LivingEffectiveLevelCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MaxConcentrationCalculator">DOL.GS.PropertyCalc.MaxConcentrationCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MaxHealthCalculator">DOL.GS.PropertyCalc.MaxHealthCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MaxManaCalculator">DOL.GS.PropertyCalc.MaxManaCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MaxSpeedCalculator">DOL.GS.PropertyCalc.MaxSpeedCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MeleeDamagePercentCalculator">DOL.GS.PropertyCalc.MeleeDamagePercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MeleeSpeedPercentCalculator">DOL.GS.PropertyCalc.MeleeSpeedPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MesmerizeDurationPercentCalculator">DOL.GS.PropertyCalc.MesmerizeDurationPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MissHitPercentCalculator">DOL.GS.PropertyCalc.MissHitPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MythicalCoinCalculator">DOL.GS.PropertyCalc.MythicalCoinCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MythicalDiscumberingCalculator">DOL.GS.PropertyCalc.MythicalDiscumberingCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_MythicalSafeFallCalculator">DOL.GS.PropertyCalc.MythicalSafeFallCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ParryChanceCalculator">DOL.GS.PropertyCalc.ParryChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_PowerRegenerationRateCalculator">DOL.GS.PropertyCalc.PowerRegenerationRateCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_RangedDamagePercentCalculator">DOL.GS.PropertyCalc.RangedDamagePercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_RealmPointsCalculator">DOL.GS.PropertyCalc.RealmPointsCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ResistCalculator">DOL.GS.PropertyCalc.ResistCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ResistNaturalCalculator">DOL.GS.PropertyCalc.ResistNaturalCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ResistPierceCalculator">DOL.GS.PropertyCalc.ResistPierceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_SkillLevelCalculator">DOL.GS.PropertyCalc.SkillLevelCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_SpeedDecreaseDurationPercentCalculator">DOL.GS.PropertyCalc.SpeedDecreaseDurationPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_SpellCastSpeedPercentCalculator">DOL.GS.PropertyCalc.SpellCastSpeedPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_SpellDamagePercentCalculator">DOL.GS.PropertyCalc.SpellDamagePercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_SpellDurationPercentCalculator">DOL.GS.PropertyCalc.SpellDurationPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_SpellFumbleChanceCalculator">DOL.GS.PropertyCalc.SpellFumbleChanceCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_SpellLevelCalculator">DOL.GS.PropertyCalc.SpellLevelCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_SpellRangePercentCalculator">DOL.GS.PropertyCalc.SpellRangePercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_StatCalculator">DOL.GS.PropertyCalc.StatCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_StunDurationPercentCalculator">DOL.GS.PropertyCalc.StunDurationPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_StyleAbsorbPercentCalculator">DOL.GS.PropertyCalc.StyleAbsorbPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_StyleDamagePercentCalculator">DOL.GS.PropertyCalc.StyleDamagePercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_ToHitBonusCalculator">DOL.GS.PropertyCalc.ToHitBonusCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_WaterSpeedCalculator">DOL.GS.PropertyCalc.WaterSpeedCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_WeaponSkillPercentCalculator">DOL.GS.PropertyCalc.WeaponSkillPercentCalculator</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PropertyCalc_XpPointsCalculator">DOL.GS.PropertyCalc.XpPointsCalculator</a><br />

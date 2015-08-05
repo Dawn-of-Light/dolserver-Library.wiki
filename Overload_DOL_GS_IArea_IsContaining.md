@@ -1,0 +1,13 @@
+# IArea.IsContaining Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_IArea_IsContaining">IsContaining(IPoint3D)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_IArea_IsContaining_1">IsContaining(IPoint3D, Boolean)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_IArea_IsContaining_2">IsContaining(Int32, Int32, Int32)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_IArea_IsContaining_3">IsContaining(Int32, Int32, Int32, Boolean)</a></td><td /></tr></table>&nbsp;
+<a href="#iarea.iscontaining-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_IArea">IArea Interface</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

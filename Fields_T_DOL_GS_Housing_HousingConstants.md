@@ -1,0 +1,15 @@
+# HousingConstants Fields
+ 
+
+The <a href="T_DOL_GS_Housing_HousingConstants">HousingConstants</a> type exposes the following members.
+
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_AllowAddHouseHookpoint">AllowAddHouseHookpoint</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_BPsForHouseRent">BPsForHouseRent</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_ConsignmentPositioning">ConsignmentPositioning</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_HouseForHouseRent">HouseForHouseRent</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_HouseViewingDistance">HouseViewingDistance</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_MaxHookpointLocations">MaxHookpointLocations</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_MaxHouseModel">MaxHouseModel</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_MaxPermissionLevel">MaxPermissionLevel</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_MinPermissionLevel">MinPermissionLevel</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_MoneyForHouseRent">MoneyForHouseRent</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_RelativeHookpointsCoords">RelativeHookpointsCoords</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HousingConstants_VaultSize">VaultSize</a></td><td /></tr></table>&nbsp;
+<a href="#housingconstants-fields">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Housing_HousingConstants">HousingConstants Class</a><br /><a href="N_DOL_GS_Housing">DOL.GS.Housing Namespace</a><br />

@@ -1,0 +1,45 @@
+# TriggerAttribute.IsNullableI Property 
+ 
+
+\[Missing <summary> documentation for "P:DOL.GS.Behaviour.Attributes.TriggerAttribute.IsNullableI"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Behaviour_Attributes">DOL.GS.Behaviour.Attributes</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool IsNullableI { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property IsNullableI As Boolean
+	Get
+	Set
+```
+
+**C++**<br />
+``` C++
+public:
+property bool IsNullableI {
+	bool get ();
+	void set (bool value);
+}
+```
+
+**F#**<br />
+``` F#
+member IsNullableI : bool with get, set
+
+```
+
+
+#### Property Value
+Type: Boolean
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Behaviour_Attributes_TriggerAttribute">TriggerAttribute Class</a><br /><a href="N_DOL_GS_Behaviour_Attributes">DOL.GS.Behaviour.Attributes Namespace</a><br />

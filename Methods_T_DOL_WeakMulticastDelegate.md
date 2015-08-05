@@ -1,0 +1,15 @@
+# WeakMulticastDelegate Methods
+ 
+
+The <a href="T_DOL_WeakMulticastDelegate">WeakMulticastDelegate</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DOL_WeakMulticastDelegate_Combine_1">Combine(Delegate)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DOL_WeakMulticastDelegate_Combine">Combine(WeakMulticastDelegate, Delegate)</a></td><td /></tr><tr><td>![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DOL_WeakMulticastDelegate_CombineUnique_1">CombineUnique(Delegate)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DOL_WeakMulticastDelegate_CombineUnique">CombineUnique(WeakMulticastDelegate, Delegate)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_WeakMulticastDelegate_Dump">Dump</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals(Object)</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_WeakMulticastDelegate_Equals">Equals(Delegate)</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_WeakMulticastDelegate_Invoke">Invoke</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_WeakMulticastDelegate_InvokeSafe">InvokeSafe</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DOL_WeakMulticastDelegate_Remove_1">Remove(Delegate)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DOL_WeakMulticastDelegate_Remove">Remove(WeakMulticastDelegate, Delegate)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_WeakMulticastDelegate_ToString">ToString</a></td><td> (Overrides Object.ToString().)</td></tr></table>&nbsp;
+<a href="#weakmulticastdelegate-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_WeakMulticastDelegate">WeakMulticastDelegate Class</a><br /><a href="N_DOL">DOL Namespace</a><br />

@@ -1,0 +1,43 @@
+# GameNPC.MAX_PASSENGERS Property 
+ 
+
+\[Missing <summary> documentation for "P:DOL.GS.GameNPC.MAX_PASSENGERS"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public virtual int MAX_PASSENGERS { get; }
+```
+
+**VB**<br />
+``` VB
+Public Overridable ReadOnly Property MAX_PASSENGERS As Integer
+	Get
+```
+
+**C++**<br />
+``` C++
+public:
+virtual property int MAX_PASSENGERS {
+	int get ();
+}
+```
+
+**F#**<br />
+``` F#
+abstract MAX_PASSENGERS : int with get
+override MAX_PASSENGERS : int with get
+```
+
+
+#### Property Value
+Type: Int32
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_GameNPC">GameNPC Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

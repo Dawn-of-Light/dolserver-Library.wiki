@@ -1,0 +1,45 @@
+# Region.IsNightTime Property 
+ 
+
+\[Missing <summary> documentation for "P:DOL.GS.Region.IsNightTime"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public virtual bool IsNightTime { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Overridable Property IsNightTime As Boolean
+	Get
+	Set
+```
+
+**C++**<br />
+``` C++
+public:
+virtual property bool IsNightTime {
+	bool get ();
+	void set (bool value);
+}
+```
+
+**F#**<br />
+``` F#
+abstract IsNightTime : bool with get, set
+override IsNightTime : bool with get, set
+```
+
+
+#### Property Value
+Type: Boolean
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Region">Region Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

@@ -1,0 +1,49 @@
+# IOldAggressiveBrain.CalculateAggroLevelToTarget Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.AI.Brain.IOldAggressiveBrain.CalculateAggroLevelToTarget(DOL.GS.GameLiving)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_AI_Brain">DOL.AI.Brain</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+int CalculateAggroLevelToTarget(
+	GameLiving target
+)
+```
+
+**VB**<br />
+``` VB
+Function CalculateAggroLevelToTarget ( 
+	target As GameLiving
+) As Integer
+```
+
+**C++**<br />
+``` C++
+int CalculateAggroLevelToTarget(
+	GameLiving^ target
+)
+```
+
+**F#**<br />
+``` F#
+abstract CalculateAggroLevelToTarget : 
+        target : GameLiving -> int 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>target</dt><dd>Type: <a href="T_DOL_GS_GameLiving">DOL.GS.GameLiving</a><br />\[Missing <param name="target"/> documentation for "M:DOL.AI.Brain.IOldAggressiveBrain.CalculateAggroLevelToTarget(DOL.GS.GameLiving)"\]</dd></dl>
+
+#### Return Value
+Type: Int32<br />\[Missing <returns> documentation for "M:DOL.AI.Brain.IOldAggressiveBrain.CalculateAggroLevelToTarget(DOL.GS.GameLiving)"\]
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_AI_Brain_IOldAggressiveBrain">IOldAggressiveBrain Interface</a><br /><a href="N_DOL_AI_Brain">DOL.AI.Brain Namespace</a><br />

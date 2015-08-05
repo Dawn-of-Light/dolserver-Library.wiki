@@ -1,0 +1,15 @@
+# HouseTemplateMgr Fields
+ 
+
+The <a href="T_DOL_GS_Housing_HouseTemplateMgr">HouseTemplateMgr</a> type exposes the following members.
+
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_AlbionLotMarkerItems">AlbionLotMarkerItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_CustomLotMarkerItems">CustomLotMarkerItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_HiberniaLotMarkerItems">HiberniaLotMarkerItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_IndoorBindstoneShopItems">IndoorBindstoneShopItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_IndoorCraftShopItems">IndoorCraftShopItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_IndoorMenuItems">IndoorMenuItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_IndoorNPCShopItems">IndoorNPCShopItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_IndoorShopItems">IndoorShopItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_IndoorVaultShopItems">IndoorVaultShopItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_MidgardLotMarkerItems">MidgardLotMarkerItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_OutdoorMenuItems">OutdoorMenuItems</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Housing_HouseTemplateMgr_OutdoorShopItems">OutdoorShopItems</a></td><td /></tr></table>&nbsp;
+<a href="#housetemplatemgr-fields">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Housing_HouseTemplateMgr">HouseTemplateMgr Class</a><br /><a href="N_DOL_GS_Housing">DOL.GS.Housing Namespace</a><br />

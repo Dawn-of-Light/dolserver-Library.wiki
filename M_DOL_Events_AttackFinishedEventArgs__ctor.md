@@ -1,0 +1,46 @@
+# AttackFinishedEventArgs Constructor 
+ 
+
+Initializes a new instance of the <a href="T_DOL_Events_AttackFinishedEventArgs">AttackFinishedEventArgs</a> class
+
+**Namespace:**&nbsp;<a href="N_DOL_Events">DOL.Events</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public AttackFinishedEventArgs(
+	AttackData attackData
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub New ( 
+	attackData As AttackData
+)
+```
+
+**C++**<br />
+``` C++
+public:
+AttackFinishedEventArgs(
+	AttackData^ attackData
+)
+```
+
+**F#**<br />
+``` F#
+new : 
+        attackData : AttackData -> AttackFinishedEventArgs
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>attackData</dt><dd>Type: <a href="T_DOL_GS_AttackData">DOL.GS.AttackData</a><br />\[Missing <param name="attackData"/> documentation for "M:DOL.Events.AttackFinishedEventArgs.#ctor(DOL.GS.AttackData)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_Events_AttackFinishedEventArgs">AttackFinishedEventArgs Class</a><br /><a href="N_DOL_Events">DOL.Events Namespace</a><br />

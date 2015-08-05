@@ -1,0 +1,53 @@
+# IGameInventoryObject.DBItems Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.IGameInventoryObject.DBItems(DOL.GS.GamePlayer)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+IList<InventoryItem> DBItems(
+	GamePlayer player = null
+)
+```
+
+**VB**<br />
+``` VB
+Function DBItems ( 
+	Optional player As GamePlayer = Nothing
+) As IList(Of InventoryItem)
+```
+
+**C++**<br />
+``` C++
+IList<InventoryItem^>^ DBItems(
+	GamePlayer^ player = nullptr
+)
+```
+
+**F#**<br />
+``` F#
+abstract DBItems : 
+        ?player : GamePlayer 
+(* Defaults:
+        let _player = defaultArg player null
+*)
+-> IList<InventoryItem> 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>player (Optional)</dt><dd>Type: <a href="T_DOL_GS_GamePlayer">DOL.GS.GamePlayer</a><br />\[Missing <param name="player"/> documentation for "M:DOL.GS.IGameInventoryObject.DBItems(DOL.GS.GamePlayer)"\]</dd></dl>
+
+#### Return Value
+Type: IList(<a href="T_DOL_Database_InventoryItem">InventoryItem</a>)<br />\[Missing <returns> documentation for "M:DOL.GS.IGameInventoryObject.DBItems(DOL.GS.GamePlayer)"\]
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_IGameInventoryObject">IGameInventoryObject Interface</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

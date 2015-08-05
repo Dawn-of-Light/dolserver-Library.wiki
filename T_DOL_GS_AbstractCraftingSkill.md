@@ -1,0 +1,60 @@
+# AbstractCraftingSkill Class
+ 
+
+\[Missing <summary> documentation for "T:DOL.GS.AbstractCraftingSkill"\]
+
+
+## Inheritance Hierarchy
+System.Object<br />&nbsp;&nbsp;DOL.GS.AbstractCraftingSkill<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="#inheritance-hierarchy" />
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public abstract class AbstractCraftingSkill
+```
+
+**VB**<br />
+``` VB
+Public MustInherit Class AbstractCraftingSkill
+```
+
+**C++**<br />
+``` C++
+public ref class AbstractCraftingSkill abstract
+```
+
+**F#**<br />
+``` F#
+[<AbstractClassAttribute>]
+type AbstractCraftingSkill =  class end
+```
+
+The AbstractCraftingSkill type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="M_DOL_GS_AbstractCraftingSkill__cctor">AbstractCraftingSkill</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill__ctor">AbstractCraftingSkill</a></td><td>
+Initializes a new instance of the AbstractCraftingSkill class</td></tr></table>&nbsp;
+<a href="#abstractcraftingskill-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractCraftingSkill_CRAFTER_TITLE_PREFIX">CRAFTER_TITLE_PREFIX</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractCraftingSkill_eSkill">eSkill</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractCraftingSkill_Icon">Icon</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractCraftingSkill_Name">Name</a></td><td /></tr></table>&nbsp;
+<a href="#abstractcraftingskill-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_BuildCraftedItem">BuildCraftedItem</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_CalculateChanceToGainPoint">CalculateChanceToGainPoint</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_CalculateChanceToMakeItem">CalculateChanceToMakeItem</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_CanPlayerStartToCraftItem">CanPlayerStartToCraftItem</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_CheckForTools">CheckForTools</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_CheckRawMaterials">CheckRawMaterials</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_CheckSecondCraftingSkillRequirement">CheckSecondCraftingSkillRequirement</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_CraftItem">CraftItem</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_GainCraftingSkillPoints">GainCraftingSkillPoints</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_GetCraftingTime">GetCraftingTime</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_GetItemCon">GetItemCon</a></td><td /></tr><tr><td>![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_GetQuality">GetQuality</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_GetSecondaryCraftingSkillMinimumLevel">GetSecondaryCraftingSkillMinimumLevel</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_MakeItem">MakeItem</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_RemoveUsedMaterials">RemoveUsedMaterials</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_StartCraftingTimerAndSetCallBackMethod">StartCraftingTimerAndSetCallBackMethod</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_AbstractCraftingSkill_StopCraftingCurrentItem">StopCraftingCurrentItem</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>ToString</td><td> (Inherited from Object.)</td></tr></table>&nbsp;
+<a href="#abstractcraftingskill-class">Back to Top</a>
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_AbstractCraftingSkill_CRAFT_DISTANCE">CRAFT_DISTANCE</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_AbstractCraftingSkill_log">log</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_AbstractCraftingSkill_PLAYER_CRAFTER">PLAYER_CRAFTER</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_AbstractCraftingSkill_RECIPE_BEING_CRAFTED">RECIPE_BEING_CRAFTED</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_AbstractCraftingSkill_RECIPE_RAW_MATERIAL_LIST">RECIPE_RAW_MATERIAL_LIST</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_AbstractCraftingSkill_subSkillCap">subSkillCap</a></td><td /></tr></table>&nbsp;
+<a href="#abstractcraftingskill-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_DOL_GS">DOL.GS Namespace</a><br />
+
+## Inheritance HierarchySystem.Object<br />&nbsp;&nbsp;DOL.GS.AbstractCraftingSkill<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_AbstractProfession">DOL.GS.AbstractProfession</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_ClothWorking">DOL.GS.ClothWorking</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GemCutting">DOL.GS.GemCutting</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_HerbalCrafting">DOL.GS.HerbalCrafting</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_LeatherCrafting">DOL.GS.LeatherCrafting</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_MetalWorking">DOL.GS.MetalWorking</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_WoodWorking">DOL.GS.WoodWorking</a><br />

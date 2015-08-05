@@ -1,0 +1,15 @@
+# GameObjectEvent Fields
+ 
+
+The <a href="T_DOL_Events_GameObjectEvent">GameObjectEvent</a> type exposes the following members.
+
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_AddToWorld">AddToWorld</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_Delete">Delete</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_FinishedLosCheck">FinishedLosCheck</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_Interact">Interact</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_InteractFailed">InteractFailed</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_InteractWith">InteractWith</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_Events_DOLEvent_m_EventName">m_EventName</a></td><td> (Inherited from <a href="T_DOL_Events_DOLEvent">DOLEvent</a>.)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_MoveTo">MoveTo</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_ReceiveItem">ReceiveItem</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_ReceiveMoney">ReceiveMoney</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_RemoveFromWorld">RemoveFromWorld</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GameObjectEvent_TakeDamage">TakeDamage</a></td><td /></tr></table>&nbsp;
+<a href="#gameobjectevent-fields">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_Events_GameObjectEvent">GameObjectEvent Class</a><br /><a href="N_DOL_Events">DOL.Events Namespace</a><br />

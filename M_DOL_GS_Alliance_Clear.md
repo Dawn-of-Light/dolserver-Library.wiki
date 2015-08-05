@@ -1,0 +1,37 @@
+# Alliance.Clear Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Alliance.Clear"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void Clear()
+```
+
+**VB**<br />
+``` VB
+Public Sub Clear
+```
+
+**C++**<br />
+``` C++
+public:
+void Clear()
+```
+
+**F#**<br />
+``` F#
+member Clear : unit -> unit 
+
+```
+
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Alliance">Alliance Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

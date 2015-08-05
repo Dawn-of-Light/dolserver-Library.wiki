@@ -1,0 +1,15 @@
+# Region Fields
+ 
+
+The <a href="T_DOL_GS_Region">Region</a> type exposes the following members.
+
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Region_CLEANUPTIMER">CLEANUPTIMER</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_graveStones">m_graveStones</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_isDisabled">m_isDisabled</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_loadObjects">m_loadObjects</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_lockAreas">m_lockAreas</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_mobsRespawning">m_mobsRespawning</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_nextObjectSlot">m_nextObjectSlot</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_numPlayer">m_numPlayer</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_objects">m_objects</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_objectsAllocatedSlots">m_objectsAllocatedSlots</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_objectsInRegion">m_objectsInRegion</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_timeManager">m_timeManager</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_ZoneAreas">m_ZoneAreas</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_ZoneAreasCount">m_ZoneAreasCount</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Region_m_zones">m_zones</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Region_MINIMUMSIZE">MINIMUMSIZE</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DOL_GS_Region_ObjectsSyncLock">ObjectsSyncLock</a></td><td /></tr></table>&nbsp;
+<a href="#region-fields">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Region">Region Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

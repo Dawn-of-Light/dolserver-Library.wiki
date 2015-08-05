@@ -1,0 +1,39 @@
+# GameSpellEffect.m_expired Field
+ 
+
+\[Missing <summary> documentation for "F:DOL.GS.Effects.GameSpellEffect.m_expired"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Effects">DOL.GS.Effects</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected bool m_expired
+```
+
+**VB**<br />
+``` VB
+Protected m_expired As Boolean
+```
+
+**C++**<br />
+``` C++
+protected:
+bool m_expired
+```
+
+**F#**<br />
+``` F#
+val mutable m_expired: bool
+```
+
+
+#### Field Value
+Type: Boolean
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Effects_GameSpellEffect">GameSpellEffect Class</a><br /><a href="N_DOL_GS_Effects">DOL.GS.Effects Namespace</a><br />

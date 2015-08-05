@@ -1,0 +1,15 @@
+# Square Fields
+ 
+
+The <a href="T_DOL_GS_Area_Square">Area.Square</a> type exposes the following members.
+
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_canBroadcast">m_canBroadcast</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_checkLOS">m_checkLOS</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_dbArea">m_dbArea</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_Description">m_Description</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_displayMessage">m_displayMessage</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Area_Square_m_Height">m_Height</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_ID">m_ID</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_safeArea">m_safeArea</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_sound">m_sound</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_AbstractArea_m_translationId">m_translationId</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Area_Square_m_Width">m_Width</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Area_Square_m_X">m_X</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Area_Square_m_Y">m_Y</a></td><td /></tr></table>&nbsp;
+<a href="#square-fields">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Area_Square">Area.Square Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

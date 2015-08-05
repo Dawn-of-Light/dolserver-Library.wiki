@@ -1,0 +1,15 @@
+# BaseQuest Fields
+ 
+
+The <a href="T_DOL_GS_Quests_BaseQuest">BaseQuest</a> type exposes the following members.
+
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DOL_GS_Quests_BaseQuest_m_animEmoteObjectQueue">m_animEmoteObjectQueue</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DOL_GS_Quests_BaseQuest_m_animEmoteTeleportTimerQueue">m_animEmoteTeleportTimerQueue</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DOL_GS_Quests_BaseQuest_m_animSpellObjectQueue">m_animSpellObjectQueue</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DOL_GS_Quests_BaseQuest_m_animSpellTeleportTimerQueue">m_animSpellTeleportTimerQueue</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Quests_AbstractQuest_m_currentCommand">m_currentCommand</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractQuest">AbstractQuest</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Quests_AbstractQuest_m_customProperties">m_customProperties</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractQuest">AbstractQuest</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Quests_AbstractQuest_m_offerPlayer">m_offerPlayer</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractQuest">AbstractQuest</a>.)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DOL_GS_Quests_BaseQuest_m_portDestinationQueue">m_portDestinationQueue</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DOL_GS_Quests_BaseQuest_m_portObjectQueue">m_portObjectQueue</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DOL_GS_Quests_BaseQuest_m_portTeleportTimerQueue">m_portTeleportTimerQueue</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Quests_AbstractQuest_m_questLevel">m_questLevel</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractQuest">AbstractQuest</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_Quests_AbstractQuest_m_questPlayer">m_questPlayer</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractQuest">AbstractQuest</a>.)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_Quests_BaseQuest_SAVE_INTO_DATABASE">SAVE_INTO_DATABASE</a></td><td /></tr></table>&nbsp;
+<a href="#basequest-fields">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Quests_BaseQuest">BaseQuest Class</a><br /><a href="N_DOL_GS_Quests">DOL.GS.Quests Namespace</a><br />

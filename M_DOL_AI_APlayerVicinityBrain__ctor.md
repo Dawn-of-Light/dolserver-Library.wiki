@@ -1,0 +1,36 @@
+# APlayerVicinityBrain Constructor 
+ 
+
+Initializes a new instance of the <a href="T_DOL_AI_APlayerVicinityBrain">APlayerVicinityBrain</a> class
+
+**Namespace:**&nbsp;<a href="N_DOL_AI">DOL.AI</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public APlayerVicinityBrain()
+```
+
+**VB**<br />
+``` VB
+Public Sub New
+```
+
+**C++**<br />
+``` C++
+public:
+APlayerVicinityBrain()
+```
+
+**F#**<br />
+``` F#
+new : unit -> APlayerVicinityBrain
+```
+
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_AI_APlayerVicinityBrain">APlayerVicinityBrain Class</a><br /><a href="N_DOL_AI">DOL.AI Namespace</a><br />

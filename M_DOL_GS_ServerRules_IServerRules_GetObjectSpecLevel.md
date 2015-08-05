@@ -1,0 +1,53 @@
+# IServerRules.GetObjectSpecLevel Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.ServerRules.IServerRules.GetObjectSpecLevel(DOL.GS.GamePlayer,DOL.GS.eObjectType)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_ServerRules">DOL.GS.ServerRules</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+int GetObjectSpecLevel(
+	GamePlayer player,
+	eObjectType objectType
+)
+```
+
+**VB**<br />
+``` VB
+Function GetObjectSpecLevel ( 
+	player As GamePlayer,
+	objectType As eObjectType
+) As Integer
+```
+
+**C++**<br />
+``` C++
+int GetObjectSpecLevel(
+	GamePlayer^ player, 
+	eObjectType objectType
+)
+```
+
+**F#**<br />
+``` F#
+abstract GetObjectSpecLevel : 
+        player : GamePlayer * 
+        objectType : eObjectType -> int 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>player</dt><dd>Type: <a href="T_DOL_GS_GamePlayer">DOL.GS.GamePlayer</a><br />\[Missing <param name="player"/> documentation for "M:DOL.GS.ServerRules.IServerRules.GetObjectSpecLevel(DOL.GS.GamePlayer,DOL.GS.eObjectType)"\]</dd><dt>objectType</dt><dd>Type: <a href="T_DOL_GS_eObjectType">DOL.GS.eObjectType</a><br />\[Missing <param name="objectType"/> documentation for "M:DOL.GS.ServerRules.IServerRules.GetObjectSpecLevel(DOL.GS.GamePlayer,DOL.GS.eObjectType)"\]</dd></dl>
+
+#### Return Value
+Type: Int32<br />\[Missing <returns> documentation for "M:DOL.GS.ServerRules.IServerRules.GetObjectSpecLevel(DOL.GS.GamePlayer,DOL.GS.eObjectType)"\]
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_ServerRules_IServerRules">IServerRules Interface</a><br /><a href="N_DOL_GS_ServerRules">DOL.GS.ServerRules Namespace</a><br />

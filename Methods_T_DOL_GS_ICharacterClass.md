@@ -1,0 +1,15 @@
+# ICharacterClass Methods
+ 
+
+The <a href="T_DOL_GS_ICharacterClass">ICharacterClass</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_CanChangeCastingSpeed">CanChangeCastingSpeed</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_ChampionTrainerType">ChampionTrainerType</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_CommandNpcRelease">CommandNpcRelease</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_CreateShadeEffect">CreateShadeEffect</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_Die">Die</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_GetAutotrainableSkills">GetAutotrainableSkills</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_GetTitle">GetTitle</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_HasAdvancedFromBaseClass">HasAdvancedFromBaseClass</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_Init">Init</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_Notify">Notify</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_OnLevelUp">OnLevelUp</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_OnPetReleased">OnPetReleased</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_OnRealmLevelUp">OnRealmLevelUp</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_OnSkillTrained">OnSkillTrained</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_RemoveFromWorld">RemoveFromWorld</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_SetControlledBrain">SetControlledBrain</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_Shade">Shade</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_ICharacterClass_StartAttack">StartAttack</a></td><td /></tr></table>&nbsp;
+<a href="#icharacterclass-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_ICharacterClass">ICharacterClass Interface</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

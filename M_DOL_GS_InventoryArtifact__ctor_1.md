@@ -1,0 +1,46 @@
+# InventoryArtifact Constructor (InventoryItem)
+ 
+
+Initializes a new instance of the <a href="T_DOL_GS_InventoryArtifact">InventoryArtifact</a> class
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public InventoryArtifact(
+	InventoryItem item
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub New ( 
+	item As InventoryItem
+)
+```
+
+**C++**<br />
+``` C++
+public:
+InventoryArtifact(
+	InventoryItem^ item
+)
+```
+
+**F#**<br />
+``` F#
+new : 
+        item : InventoryItem -> InventoryArtifact
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>item</dt><dd>Type: <a href="T_DOL_Database_InventoryItem">DOL.Database.InventoryItem</a><br />\[Missing <param name="item"/> documentation for "M:DOL.GS.InventoryArtifact.#ctor(DOL.Database.InventoryItem)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_InventoryArtifact">InventoryArtifact Class</a><br /><a href="Overload_DOL_GS_InventoryArtifact__ctor">InventoryArtifact Overload</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

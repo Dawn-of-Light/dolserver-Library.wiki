@@ -1,0 +1,39 @@
+# RegionEvent.PlayerLeave Field
+ 
+
+\[Missing <summary> documentation for "F:DOL.Events.RegionEvent.PlayerLeave"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_Events">DOL.Events</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static readonly RegionEvent PlayerLeave
+```
+
+**VB**<br />
+``` VB
+Public Shared ReadOnly PlayerLeave As RegionEvent
+```
+
+**C++**<br />
+``` C++
+public:
+static initonly RegionEvent^ PlayerLeave
+```
+
+**F#**<br />
+``` F#
+static val PlayerLeave: RegionEvent
+```
+
+
+#### Field Value
+Type: <a href="T_DOL_Events_RegionEvent">RegionEvent</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_Events_RegionEvent">RegionEvent Class</a><br /><a href="N_DOL_Events">DOL.Events Namespace</a><br />

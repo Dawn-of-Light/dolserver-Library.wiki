@@ -1,0 +1,39 @@
+# Style.baseStyle Field
+ 
+
+\[Missing <summary> documentation for "F:DOL.GS.Styles.Style.baseStyle"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Styles">DOL.GS.Styles</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected DBStyle baseStyle
+```
+
+**VB**<br />
+``` VB
+Protected baseStyle As DBStyle
+```
+
+**C++**<br />
+``` C++
+protected:
+DBStyle^ baseStyle
+```
+
+**F#**<br />
+``` F#
+val mutable baseStyle: DBStyle
+```
+
+
+#### Field Value
+Type: <a href="T_DOL_Database_DBStyle">DBStyle</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Styles_Style">Style Class</a><br /><a href="N_DOL_GS_Styles">DOL.GS.Styles Namespace</a><br />

@@ -1,0 +1,61 @@
+# GameServerConfiguration Class
+ 
+
+\[Missing <summary> documentation for "T:DOL.GS.GameServerConfiguration"\]
+
+
+## Inheritance Hierarchy
+System.Object<br />&nbsp;&nbsp;<a href="T_DOL_Config_BaseServerConfiguration">DOL.Config.BaseServerConfiguration</a><br />&nbsp;&nbsp;&nbsp;&nbsp;DOL.GS.GameServerConfiguration<br />
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public class GameServerConfiguration : BaseServerConfiguration
+```
+
+**VB**<br />
+``` VB
+Public Class GameServerConfiguration
+	Inherits BaseServerConfiguration
+```
+
+**C++**<br />
+``` C++
+public ref class GameServerConfiguration : public BaseServerConfiguration
+```
+
+**F#**<br />
+``` F#
+type GameServerConfiguration =  
+    class
+        inherit BaseServerConfiguration
+    end
+```
+
+The GameServerConfiguration type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_GameServerConfiguration__ctor">GameServerConfiguration</a></td><td>
+Initializes a new instance of the GameServerConfiguration class</td></tr></table>&nbsp;
+<a href="#gameserverconfiguration-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_AutoAccountCreation">AutoAccountCreation</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_AutoSave">AutoSave</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_CheatLoggerName">CheatLoggerName</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_CpuCount">CpuCount</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_CPUUse">CPUUse</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_DBConnectionString">DBConnectionString</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_DBType">DBType</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Config_BaseServerConfiguration_DetectRegionIP">DetectRegionIP</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Config_BaseServerConfiguration_EnableUPnP">EnableUPnP</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_GMActionsLoggerName">GMActionsLoggerName</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_InvalidNamesFile">InvalidNamesFile</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_InventoryLoggerName">InventoryLoggerName</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Config_BaseServerConfiguration_IP">IP</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_LogConfigFile">LogConfigFile</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_MaxClientCount">MaxClientCount</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Config_BaseServerConfiguration_Port">Port</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Config_BaseServerConfiguration_RegionIP">RegionIP</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Config_BaseServerConfiguration_RegionPort">RegionPort</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_RootDirectory">RootDirectory</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_SaveInterval">SaveInterval</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_ScriptAssemblies">ScriptAssemblies</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_ScriptCompilationTarget">ScriptCompilationTarget</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_ServerName">ServerName</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_ServerNameShort">ServerNameShort</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_ServerType">ServerType</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Config_BaseServerConfiguration_UDPIP">UDPIP</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServerConfiguration_UDPOutEndpoint">UDPOutEndpoint</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Config_BaseServerConfiguration_UDPPort">UDPPort</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr></table>&nbsp;
+<a href="#gameserverconfiguration-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_GameServerConfiguration_LoadFromConfig">LoadFromConfig</a></td><td> (Overrides <a href="M_DOL_Config_BaseServerConfiguration_LoadFromConfig">BaseServerConfiguration.LoadFromConfig(ConfigElement)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Config_BaseServerConfiguration_LoadFromXMLFile">LoadFromXMLFile</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_GameServerConfiguration_SaveToConfig">SaveToConfig</a></td><td> (Overrides <a href="M_DOL_Config_BaseServerConfiguration_SaveToConfig">BaseServerConfiguration.SaveToConfig(ConfigElement)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Config_BaseServerConfiguration_SaveToXMLFile">SaveToXMLFile</a></td><td> (Inherited from <a href="T_DOL_Config_BaseServerConfiguration">BaseServerConfiguration</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>ToString</td><td> (Inherited from Object.)</td></tr></table>&nbsp;
+<a href="#gameserverconfiguration-class">Back to Top</a>
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_autoAccountCreation">m_autoAccountCreation</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_autoSave">m_autoSave</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_cheatLoggerName">m_cheatLoggerName</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_cpuCount">m_cpuCount</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_dbConnectionString">m_dbConnectionString</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_dbType">m_dbType</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_gmActionsLoggerName">m_gmActionsLoggerName</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_invalidNamesFile">m_invalidNamesFile</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_logConfigFile">m_logConfigFile</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_maxClientCount">m_maxClientCount</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_rootDirectory">m_rootDirectory</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_saveInterval">m_saveInterval</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_scriptAssemblies">m_scriptAssemblies</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_scriptCompilationTarget">m_scriptCompilationTarget</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_ServerName">m_ServerName</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_ServerNameShort">m_ServerNameShort</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_serverType">m_serverType</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_GameServerConfiguration_m_udpOutEndpoint">m_udpOutEndpoint</a></td><td /></tr></table>&nbsp;
+<a href="#gameserverconfiguration-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_DOL_GS">DOL.GS Namespace</a><br />

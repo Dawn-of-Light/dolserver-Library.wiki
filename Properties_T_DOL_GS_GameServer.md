@@ -1,0 +1,15 @@
+# GameServer Properties
+ 
+
+The <a href="T_DOL_GS_GameServer">GameServer</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Network_BaseServer_ClientCount">ClientCount</a></td><td> (Inherited from <a href="T_DOL_Network_BaseServer">BaseServer</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_Configuration">Configuration</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_DOL_GS_GameServer_Database">Database</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_DOL_GS_GameServer_Instance">Instance</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_InvalidNames">InvalidNames</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_IsRunning">IsRunning</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_DOL_GS_GameServer_KeepManager">KeepManager</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_Logger">Logger</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_MaxPacketPoolSize">MaxPacketPoolSize</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_PacketPoolSize">PacketPoolSize</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_SaveInterval">SaveInterval</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_DOL_GS_GameServer_ServerRules">ServerRules</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_ServerStatus">ServerStatus</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameServer_TickCount">TickCount</a></td><td /></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_DOL_GS_GameServer_UDPBuffer">UDPBuffer</a></td><td /></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_DOL_GS_GameServer_UDPSocket">UDPSocket</a></td><td /></tr></table>&nbsp;
+<a href="#gameserver-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_GameServer">GameServer Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

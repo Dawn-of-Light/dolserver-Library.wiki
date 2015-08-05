@@ -1,0 +1,17 @@
+# TraitorInCotswold Constructor 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_Albion_TraitorInCotswold__ctor">TraitorInCotswold()</a></td><td>
+Initializes a new instance of the <a href="T_DOL_GS_Quests_Albion_TraitorInCotswold">TraitorInCotswold</a> class</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_Albion_TraitorInCotswold__ctor_1">TraitorInCotswold(GamePlayer)</a></td><td>
+Initializes a new instance of the <a href="T_DOL_GS_Quests_Albion_TraitorInCotswold">TraitorInCotswold</a> class</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_Albion_TraitorInCotswold__ctor_2">TraitorInCotswold(GamePlayer, DBQuest)</a></td><td>
+Initializes a new instance of the <a href="T_DOL_GS_Quests_Albion_TraitorInCotswold">TraitorInCotswold</a> class</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_Albion_TraitorInCotswold__ctor_3">TraitorInCotswold(GamePlayer, Int32)</a></td><td>
+Initializes a new instance of the <a href="T_DOL_GS_Quests_Albion_TraitorInCotswold">TraitorInCotswold</a> class</td></tr></table>&nbsp;
+<a href="#traitorincotswold-constructor">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Quests_Albion_TraitorInCotswold">TraitorInCotswold Class</a><br /><a href="N_DOL_GS_Quests_Albion">DOL.GS.Quests.Albion Namespace</a><br />

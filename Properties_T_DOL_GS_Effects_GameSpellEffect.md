@@ -1,0 +1,15 @@
+# GameSpellEffect Properties
+ 
+
+The <a href="T_DOL_GS_Effects_GameSpellEffect">GameSpellEffect</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_Concentration">Concentration</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_DelveInfo">DelveInfo</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_Duration">Duration</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_Effectiveness">Effectiveness</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_Icon">Icon</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_ImmunityDuration">ImmunityDuration</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_ImmunityState">ImmunityState</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_InternalID">InternalID</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_IsDisabled">IsDisabled</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_IsExpired">IsExpired</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_Name">Name</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_Owner">Owner</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_OwnerName">OwnerName</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_PulseFreq">PulseFreq</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_RemainingTime">RemainingTime</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_Spell">Spell</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Effects_GameSpellEffect_SpellHandler">SpellHandler</a></td><td /></tr></table>&nbsp;
+<a href="#gamespelleffect-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Effects_GameSpellEffect">GameSpellEffect Class</a><br /><a href="N_DOL_GS_Effects">DOL.GS.Effects Namespace</a><br />

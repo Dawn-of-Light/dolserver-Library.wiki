@@ -1,0 +1,55 @@
+# AbstractQuest.RemoveItem Method (GamePlayer, ItemTemplate, Boolean)
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Quests.AbstractQuest.RemoveItem(DOL.GS.GamePlayer,DOL.Database.ItemTemplate,System.Boolean)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Quests">DOL.GS.Quests</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected static void RemoveItem(
+	GamePlayer player,
+	ItemTemplate itemTemplate,
+	bool notify
+)
+```
+
+**VB**<br />
+``` VB
+Protected Shared Sub RemoveItem ( 
+	player As GamePlayer,
+	itemTemplate As ItemTemplate,
+	notify As Boolean
+)
+```
+
+**C++**<br />
+``` C++
+protected:
+static void RemoveItem(
+	GamePlayer^ player, 
+	ItemTemplate^ itemTemplate, 
+	bool notify
+)
+```
+
+**F#**<br />
+``` F#
+static member RemoveItem : 
+        player : GamePlayer * 
+        itemTemplate : ItemTemplate * 
+        notify : bool -> unit 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>player</dt><dd>Type: <a href="T_DOL_GS_GamePlayer">DOL.GS.GamePlayer</a><br />\[Missing <param name="player"/> documentation for "M:DOL.GS.Quests.AbstractQuest.RemoveItem(DOL.GS.GamePlayer,DOL.Database.ItemTemplate,System.Boolean)"\]</dd><dt>itemTemplate</dt><dd>Type: <a href="T_DOL_Database_ItemTemplate">DOL.Database.ItemTemplate</a><br />\[Missing <param name="itemTemplate"/> documentation for "M:DOL.GS.Quests.AbstractQuest.RemoveItem(DOL.GS.GamePlayer,DOL.Database.ItemTemplate,System.Boolean)"\]</dd><dt>notify</dt><dd>Type: System.Boolean<br />\[Missing <param name="notify"/> documentation for "M:DOL.GS.Quests.AbstractQuest.RemoveItem(DOL.GS.GamePlayer,DOL.Database.ItemTemplate,System.Boolean)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Quests_AbstractQuest">AbstractQuest Class</a><br /><a href="Overload_DOL_GS_Quests_AbstractQuest_RemoveItem">RemoveItem Overload</a><br /><a href="N_DOL_GS_Quests">DOL.GS.Quests Namespace</a><br />

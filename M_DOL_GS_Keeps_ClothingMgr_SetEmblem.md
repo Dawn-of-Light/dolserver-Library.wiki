@@ -1,0 +1,47 @@
+# ClothingMgr.SetEmblem Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Keeps.ClothingMgr.SetEmblem(DOL.GS.Keeps.GameKeepGuard)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Keeps">DOL.GS.Keeps</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static void SetEmblem(
+	GameKeepGuard guard
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Sub SetEmblem ( 
+	guard As GameKeepGuard
+)
+```
+
+**C++**<br />
+``` C++
+public:
+static void SetEmblem(
+	GameKeepGuard^ guard
+)
+```
+
+**F#**<br />
+``` F#
+static member SetEmblem : 
+        guard : GameKeepGuard -> unit 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>guard</dt><dd>Type: <a href="T_DOL_GS_Keeps_GameKeepGuard">DOL.GS.Keeps.GameKeepGuard</a><br />\[Missing <param name="guard"/> documentation for "M:DOL.GS.Keeps.ClothingMgr.SetEmblem(DOL.GS.Keeps.GameKeepGuard)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Keeps_ClothingMgr">ClothingMgr Class</a><br /><a href="N_DOL_GS_Keeps">DOL.GS.Keeps Namespace</a><br />

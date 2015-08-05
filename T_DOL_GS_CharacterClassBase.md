@@ -1,0 +1,64 @@
+# CharacterClassBase Class
+ 
+
+\[Missing <summary> documentation for "T:DOL.GS.CharacterClassBase"\]
+
+
+## Inheritance Hierarchy
+System.Object<br />&nbsp;&nbsp;DOL.GS.CharacterClassBase<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="#inheritance-hierarchy" />
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public abstract class CharacterClassBase : ICharacterClass
+```
+
+**VB**<br />
+``` VB
+Public MustInherit Class CharacterClassBase
+	Implements ICharacterClass
+```
+
+**C++**<br />
+``` C++
+public ref class CharacterClassBase abstract : ICharacterClass
+```
+
+**F#**<br />
+``` F#
+[<AbstractClassAttribute>]
+type CharacterClassBase =  
+    class
+        interface ICharacterClass
+    end
+```
+
+The CharacterClassBase type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="M_DOL_GS_CharacterClassBase__cctor">CharacterClassBase</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase__ctor">CharacterClassBase</a></td><td>
+Initializes a new instance of the CharacterClassBase class</td></tr></table>&nbsp;
+<a href="#characterclassbase-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_AdjustedSpecPointsMultiplier">AdjustedSpecPointsMultiplier</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_BaseHP">BaseHP</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_BaseName">BaseName</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_CanUseLefthandedWeapon">CanUseLefthandedWeapon</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_ClassType">ClassType</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_FemaleName">FemaleName</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_HealthPercentGroupWindow">HealthPercentGroupWindow</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_ID">ID</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_ManaStat">ManaStat</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_MaxPulsingSpells">MaxPulsingSpells</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_Name">Name</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_Player">Player</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_PrimaryStat">PrimaryStat</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_Profession">Profession</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_SecondaryStat">SecondaryStat</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_SpecPointsMultiplier">SpecPointsMultiplier</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_TertiaryStat">TertiaryStat</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_WeaponSkillBase">WeaponSkillBase</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_CharacterClassBase_WeaponSkillRangedBase">WeaponSkillRangedBase</a></td><td /></tr></table>&nbsp;
+<a href="#characterclassbase-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_CanChangeCastingSpeed">CanChangeCastingSpeed</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_ChampionTrainerType">ChampionTrainerType</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_CommandNpcRelease">CommandNpcRelease</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_CreateShadeEffect">CreateShadeEffect</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_Die">Die</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_GetAutotrainableSkills">GetAutotrainableSkills</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_GetTitle">GetTitle</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_HasAdvancedFromBaseClass">HasAdvancedFromBaseClass</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_Init">Init</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_Notify">Notify</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_OnLevelUp">OnLevelUp</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_OnPetReleased">OnPetReleased</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_OnRealmLevelUp">OnRealmLevelUp</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_OnSkillTrained">OnSkillTrained</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_RemoveFromWorld">RemoveFromWorld</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_SetControlledBrain">SetControlledBrain</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_Shade">Shade</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_CharacterClassBase_StartAttack">StartAttack</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>ToString</td><td> (Inherited from Object.)</td></tr></table>&nbsp;
+<a href="#characterclassbase-class">Back to Top</a>
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_GS_CharacterClassBase_log">log</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_baseHP">m_baseHP</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_basename">m_basename</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_femaleName">m_femaleName</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_id">m_id</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_manaStat">m_manaStat</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_name">m_name</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_primaryStat">m_primaryStat</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_profession">m_profession</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_secondaryStat">m_secondaryStat</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_specializationMultiplier">m_specializationMultiplier</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_tertiaryStat">m_tertiaryStat</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_wsbase">m_wsbase</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_CharacterClassBase_m_wsbaseRanged">m_wsbaseRanged</a></td><td /></tr></table>&nbsp;
+<a href="#characterclassbase-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_DOL_GS">DOL.GS Namespace</a><br />
+
+## Inheritance HierarchySystem.Object<br />&nbsp;&nbsp;DOL.GS.CharacterClassBase<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_DefaultCharacterClass">DOL.GS.DefaultCharacterClass</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassAcolyte">DOL.GS.PlayerClass.ClassAcolyte</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassAlbionRogue">DOL.GS.PlayerClass.ClassAlbionRogue</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassDisciple">DOL.GS.PlayerClass.ClassDisciple</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassElementalist">DOL.GS.PlayerClass.ClassElementalist</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassFighter">DOL.GS.PlayerClass.ClassFighter</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassForester">DOL.GS.PlayerClass.ClassForester</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassGuardian">DOL.GS.PlayerClass.ClassGuardian</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassMage">DOL.GS.PlayerClass.ClassMage</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassMagician">DOL.GS.PlayerClass.ClassMagician</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassMidgardRogue">DOL.GS.PlayerClass.ClassMidgardRogue</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassMystic">DOL.GS.PlayerClass.ClassMystic</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassNaturalist">DOL.GS.PlayerClass.ClassNaturalist</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassSeer">DOL.GS.PlayerClass.ClassSeer</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassStalker">DOL.GS.PlayerClass.ClassStalker</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PlayerClass_ClassViking">DOL.GS.PlayerClass.ClassViking</a><br />

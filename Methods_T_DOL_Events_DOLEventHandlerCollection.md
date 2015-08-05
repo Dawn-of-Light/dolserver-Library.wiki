@@ -1,0 +1,15 @@
+# DOLEventHandlerCollection Methods
+ 
+
+The <a href="T_DOL_Events_DOLEventHandlerCollection">DOLEventHandlerCollection</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_AddHandler">AddHandler</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_AddHandlerUnique">AddHandlerUnique</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_GetEventDelegate">GetEventDelegate</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_Notify">Notify(DOLEvent)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_Notify_1">Notify(DOLEvent, EventArgs)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_Notify_2">Notify(DOLEvent, Object)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_Notify_3">Notify(DOLEvent, Object, EventArgs)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_RemoveAllHandlers">RemoveAllHandlers()</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_RemoveAllHandlers_1">RemoveAllHandlers(DOLEvent)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEventHandlerCollection_RemoveHandler">RemoveHandler</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>ToString</td><td> (Inherited from Object.)</td></tr></table>&nbsp;
+<a href="#doleventhandlercollection-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_Events_DOLEventHandlerCollection">DOLEventHandlerCollection Class</a><br /><a href="N_DOL_Events">DOL.Events Namespace</a><br />

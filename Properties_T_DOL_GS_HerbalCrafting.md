@@ -1,0 +1,15 @@
+# HerbalCrafting Properties
+ 
+
+The <a href="T_DOL_GS_HerbalCrafting">HerbalCrafting</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractCraftingSkill_CRAFTER_TITLE_PREFIX">CRAFTER_TITLE_PREFIX</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractCraftingSkill">AbstractCraftingSkill</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractCraftingSkill_eSkill">eSkill</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractCraftingSkill">AbstractCraftingSkill</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractCraftingSkill_Icon">Icon</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractCraftingSkill">AbstractCraftingSkill</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractCraftingSkill_Name">Name</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractCraftingSkill">AbstractCraftingSkill</a>.)</td></tr></table>&nbsp;
+<a href="#herbalcrafting-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_HerbalCrafting">HerbalCrafting Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

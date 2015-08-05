@@ -1,0 +1,39 @@
+# GameDragon.m_glareAnnounce Field
+ 
+
+\[Missing <summary> documentation for "F:DOL.GS.GameDragon.m_glareAnnounce"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected string m_glareAnnounce
+```
+
+**VB**<br />
+``` VB
+Protected m_glareAnnounce As String
+```
+
+**C++**<br />
+``` C++
+protected:
+String^ m_glareAnnounce
+```
+
+**F#**<br />
+``` F#
+val mutable m_glareAnnounce: string
+```
+
+
+#### Field Value
+Type: String
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_GameDragon">GameDragon Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

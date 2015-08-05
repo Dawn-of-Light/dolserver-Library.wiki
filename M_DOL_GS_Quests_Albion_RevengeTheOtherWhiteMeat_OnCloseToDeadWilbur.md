@@ -1,0 +1,55 @@
+# RevengeTheOtherWhiteMeat.OnCloseToDeadWilbur Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Quests.Albion.RevengeTheOtherWhiteMeat.OnCloseToDeadWilbur(DOL.Events.DOLEvent,System.Object,System.EventArgs)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Quests_Albion">DOL.GS.Quests.Albion</a><br />**Assembly:**&nbsp;GameServerScripts (in GameServerScripts.dll) Version: 1.9.7.18698
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected void OnCloseToDeadWilbur(
+	DOLEvent e,
+	Object n,
+	EventArgs args
+)
+```
+
+**VB**<br />
+``` VB
+Protected Sub OnCloseToDeadWilbur ( 
+	e As DOLEvent,
+	n As Object,
+	args As EventArgs
+)
+```
+
+**C++**<br />
+``` C++
+protected:
+void OnCloseToDeadWilbur(
+	DOLEvent^ e, 
+	Object^ n, 
+	EventArgs^ args
+)
+```
+
+**F#**<br />
+``` F#
+member OnCloseToDeadWilbur : 
+        e : DOLEvent * 
+        n : Object * 
+        args : EventArgs -> unit 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>e</dt><dd>Type: <a href="T_DOL_Events_DOLEvent">DOL.Events.DOLEvent</a><br />\[Missing <param name="e"/> documentation for "M:DOL.GS.Quests.Albion.RevengeTheOtherWhiteMeat.OnCloseToDeadWilbur(DOL.Events.DOLEvent,System.Object,System.EventArgs)"\]</dd><dt>n</dt><dd>Type: System.Object<br />\[Missing <param name="n"/> documentation for "M:DOL.GS.Quests.Albion.RevengeTheOtherWhiteMeat.OnCloseToDeadWilbur(DOL.Events.DOLEvent,System.Object,System.EventArgs)"\]</dd><dt>args</dt><dd>Type: System.EventArgs<br />\[Missing <param name="args"/> documentation for "M:DOL.GS.Quests.Albion.RevengeTheOtherWhiteMeat.OnCloseToDeadWilbur(DOL.Events.DOLEvent,System.Object,System.EventArgs)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Quests_Albion_RevengeTheOtherWhiteMeat">RevengeTheOtherWhiteMeat Class</a><br /><a href="N_DOL_GS_Quests_Albion">DOL.GS.Quests.Albion Namespace</a><br />

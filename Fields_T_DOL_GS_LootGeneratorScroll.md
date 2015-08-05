@@ -1,0 +1,15 @@
+# LootGeneratorScroll Fields
+ 
+
+The <a href="T_DOL_GS_LootGeneratorScroll">LootGeneratorScroll</a> type exposes the following members.
+
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_LootGeneratorBase_m_exclusivePriority">m_exclusivePriority</a></td><td> (Inherited from <a href="T_DOL_GS_LootGeneratorBase">LootGeneratorBase</a>.)</td></tr></table>&nbsp;
+<a href="#lootgeneratorscroll-fields">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_LootGeneratorScroll">LootGeneratorScroll Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

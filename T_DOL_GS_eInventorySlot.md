@@ -1,0 +1,38 @@
+# eInventorySlot Enumeration
+ 
+
+\[Missing <summary> documentation for "T:DOL.GS.eInventorySlot"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public enum eInventorySlot
+```
+
+**VB**<br />
+``` VB
+Public Enumeration eInventorySlot
+```
+
+**C++**<br />
+``` C++
+public enum class eInventorySlot
+```
+
+**F#**<br />
+``` F#
+type eInventorySlot
+```
+
+
+## Members
+&nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LastEmptyBagHorse">**LastEmptyBagHorse**</td><td>-8</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FirstEmptyBagHorse">**FirstEmptyBagHorse**</td><td>-7</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LastEmptyQuiver">**LastEmptyQuiver**</td><td>-6</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FirstEmptyQuiver">**FirstEmptyQuiver**</td><td>-5</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LastEmptyVault">**LastEmptyVault**</td><td>-4</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FirstEmptyVault">**FirstEmptyVault**</td><td>-3</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LastEmptyBackpack">**LastEmptyBackpack**</td><td>-2</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FirstEmptyBackpack">**FirstEmptyBackpack**</td><td>-1</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Invalid">**Invalid**</td><td>0</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Ground">**Ground**</td><td>1</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Min_Inv">**Min_Inv**</td><td>7</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.HorseArmor">**HorseArmor**</td><td>7</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.HorseBarding">**HorseBarding**</td><td>8</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Horse">**Horse**</td><td>9</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.MinEquipable">**MinEquipable**</td><td>10</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.RightHandWeapon">**RightHandWeapon**</td><td>10</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LeftHandWeapon">**LeftHandWeapon**</td><td>11</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.TwoHandWeapon">**TwoHandWeapon**</td><td>12</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.DistanceWeapon">**DistanceWeapon**</td><td>13</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FirstQuiver">**FirstQuiver**</td><td>14</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.SecondQuiver">**SecondQuiver**</td><td>15</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.ThirdQuiver">**ThirdQuiver**</td><td>16</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FourthQuiver">**FourthQuiver**</td><td>17</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.HeadArmor">**HeadArmor**</td><td>21</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.HandsArmor">**HandsArmor**</td><td>22</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FeetArmor">**FeetArmor**</td><td>23</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Jewellery">**Jewellery**</td><td>24</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.TorsoArmor">**TorsoArmor**</td><td>25</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Cloak">**Cloak**</td><td>26</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LegsArmor">**LegsArmor**</td><td>27</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.ArmsArmor">**ArmsArmor**</td><td>28</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Neck">**Neck**</td><td>29</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Waist">**Waist**</td><td>32</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LeftBracer">**LeftBracer**</td><td>33</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.RightBracer">**RightBracer**</td><td>34</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LeftRing">**LeftRing**</td><td>35</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.RightRing">**RightRing**</td><td>36</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Mythical">**Mythical**</td><td>37</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.MaxEquipable">**MaxEquipable**</td><td>37</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FirstBackpack">**FirstBackpack**</td><td>40</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LastBackpack">**LastBackpack**</td><td>79</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FirstBagHorse">**FirstBagHorse**</td><td>80</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LastBagHorse">**LastBagHorse**</td><td>95</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LeftFrontSaddleBag">**LeftFrontSaddleBag**</td><td>96</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.RightFrontSaddleBag">**RightFrontSaddleBag**</td><td>97</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LeftRearSaddleBag">**LeftRearSaddleBag**</td><td>98</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.RightRearSaddleBag">**RightRearSaddleBag**</td><td>99</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.PlayerPaperDoll">**PlayerPaperDoll**</td><td>100</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Mithril">**Mithril**</td><td>101</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Platinum">**Platinum**</td><td>102</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Gold">**Gold**</td><td>103</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Silver">**Silver**</td><td>104</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Copper">**Copper**</td><td>105</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.FirstVault">**FirstVault**</td><td>110</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.LastVault">**LastVault**</td><td>149</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.HousingInventory_First">**HousingInventory_First**</td><td>150</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.HousingInventory_Last">**HousingInventory_Last**</td><td>249</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.HouseVault_First">**HouseVault_First**</td><td>1000</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.HouseVault_Last">**HouseVault_Last**</td><td>1399</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Consignment_First">**Consignment_First**</td><td>1500</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Consignment_Last">**Consignment_Last**</td><td>1599</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.MarketExplorerFirst">**MarketExplorerFirst**</td><td>1000</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Mithril178">**Mithril178**</td><td>500</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Platinum178">**Platinum178**</td><td>501</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Gold178">**Gold178**</td><td>502</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Silver178">**Silver178**</td><td>503</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Copper178">**Copper178**</td><td>504</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.NewPlayerPaperDoll">**NewPlayerPaperDoll**</td><td>600</td><td /></tr><tr><td /><td target="F:DOL.GS.eInventorySlot.Max_Inv">**Max_Inv**</td><td>249</td><td /></tr></table>
+
+## See Also
+
+
+#### Reference
+<a href="N_DOL_GS">DOL.GS Namespace</a><br />

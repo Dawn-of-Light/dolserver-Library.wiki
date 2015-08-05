@@ -1,0 +1,13 @@
+# Zone.GetSubZoneIndex Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DOL_GS_Zone_GetSubZoneIndex">GetSubZoneIndex(GameObject)</a></td><td /></tr><tr><td>![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DOL_GS_Zone_GetSubZoneIndex_1">GetSubZoneIndex(Int32, Int32)</a></td><td /></tr></table>&nbsp;
+<a href="#zone.getsubzoneindex-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Zone">Zone Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

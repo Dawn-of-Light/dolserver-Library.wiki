@@ -1,0 +1,54 @@
+# GameNpcInventoryTemplate.AddNPCEquipment Method (eInventorySlot, Int32)
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.GameNpcInventoryTemplate.AddNPCEquipment(DOL.GS.eInventorySlot,System.Int32)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool AddNPCEquipment(
+	eInventorySlot slot,
+	int model
+)
+```
+
+**VB**<br />
+``` VB
+Public Function AddNPCEquipment ( 
+	slot As eInventorySlot,
+	model As Integer
+) As Boolean
+```
+
+**C++**<br />
+``` C++
+public:
+bool AddNPCEquipment(
+	eInventorySlot slot, 
+	int model
+)
+```
+
+**F#**<br />
+``` F#
+member AddNPCEquipment : 
+        slot : eInventorySlot * 
+        model : int -> bool 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>slot</dt><dd>Type: <a href="T_DOL_GS_eInventorySlot">DOL.GS.eInventorySlot</a><br />\[Missing <param name="slot"/> documentation for "M:DOL.GS.GameNpcInventoryTemplate.AddNPCEquipment(DOL.GS.eInventorySlot,System.Int32)"\]</dd><dt>model</dt><dd>Type: System.Int32<br />\[Missing <param name="model"/> documentation for "M:DOL.GS.GameNpcInventoryTemplate.AddNPCEquipment(DOL.GS.eInventorySlot,System.Int32)"\]</dd></dl>
+
+#### Return Value
+Type: Boolean<br />\[Missing <returns> documentation for "M:DOL.GS.GameNpcInventoryTemplate.AddNPCEquipment(DOL.GS.eInventorySlot,System.Int32)"\]
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_GameNpcInventoryTemplate">GameNpcInventoryTemplate Class</a><br /><a href="Overload_DOL_GS_GameNpcInventoryTemplate_AddNPCEquipment">AddNPCEquipment Overload</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

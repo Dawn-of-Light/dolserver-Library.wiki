@@ -1,0 +1,15 @@
+# StandardMobBrain Properties
+ 
+
+The <a href="T_DOL_AI_Brain_StandardMobBrain">StandardMobBrain</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_AggroLevel">AggroLevel</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_AggroLOS">AggroLOS</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_AggroRange">AggroRange</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_AggroTable">AggroTable</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_BAFCloseRange">BAFCloseRange</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_BAFReinforcementsRange">BAFReinforcementsRange</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_BAFTargetPlayerRange">BAFTargetPlayerRange</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_ABrain_Body">Body</a></td><td> (Inherited from <a href="T_DOL_AI_ABrain">ABrain</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_CanRandomWalk">CanRandomWalk</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_ABrain_CastInterval">CastInterval</a></td><td> (Inherited from <a href="T_DOL_AI_ABrain">ABrain</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_HasAggro">HasAggro</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_ABrain_IsActive">IsActive</a></td><td> (Inherited from <a href="T_DOL_AI_ABrain">ABrain</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_DOL_AI_APlayerVicinityBrain_NoPlayersStopDelay">NoPlayersStopDelay</a></td><td> (Inherited from <a href="T_DOL_AI_APlayerVicinityBrain">APlayerVicinityBrain</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_AI_Brain_StandardMobBrain_ThinkInterval">ThinkInterval</a></td><td> (Overrides <a href="P_DOL_AI_ABrain_ThinkInterval">ABrain.ThinkInterval</a>.)</td></tr></table>&nbsp;
+<a href="#standardmobbrain-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_AI_Brain_StandardMobBrain">StandardMobBrain Class</a><br /><a href="N_DOL_AI_Brain">DOL.AI.Brain Namespace</a><br />

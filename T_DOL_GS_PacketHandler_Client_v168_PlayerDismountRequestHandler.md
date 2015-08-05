@@ -1,0 +1,61 @@
+# PlayerDismountRequestHandler Class
+ 
+
+\[Missing <summary> documentation for "T:DOL.GS.PacketHandler.Client.v168.PlayerDismountRequestHandler"\]
+
+
+## Inheritance Hierarchy
+System.Object<br />&nbsp;&nbsp;DOL.GS.PacketHandler.Client.v168.PlayerDismountRequestHandler<br />
+**Namespace:**&nbsp;<a href="N_DOL_GS_PacketHandler_Client_v168">DOL.GS.PacketHandler.Client.v168</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+[PacketHandlerAttribute(PacketHandlerType.TCP, eClientPackets.PlayerDismountRequest, 
+	"Handles Player Dismount Request.", eClientStatus.PlayerInGame)]
+public class PlayerDismountRequestHandler : IPacketHandler
+```
+
+**VB**<br />
+``` VB
+<PacketHandlerAttribute(PacketHandlerType.TCP, eClientPackets.PlayerDismountRequest, 
+	"Handles Player Dismount Request.", eClientStatus.PlayerInGame)>
+Public Class PlayerDismountRequestHandler
+	Implements IPacketHandler
+```
+
+**C++**<br />
+``` C++
+[PacketHandlerAttribute(PacketHandlerType::TCP, eClientPackets::PlayerDismountRequest, 
+	L"Handles Player Dismount Request.", eClientStatus::PlayerInGame)]
+public ref class PlayerDismountRequestHandler : IPacketHandler
+```
+
+**F#**<br />
+``` F#
+[<PacketHandlerAttribute(PacketHandlerType.TCP, eClientPackets.PlayerDismountRequest, 
+	"Handles Player Dismount Request.", eClientStatus.PlayerInGame)>]
+type PlayerDismountRequestHandler =  
+    class
+        interface IPacketHandler
+    end
+```
+
+The PlayerDismountRequestHandler type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_PacketHandler_Client_v168_PlayerDismountRequestHandler__ctor">PlayerDismountRequestHandler</a></td><td>
+Initializes a new instance of the PlayerDismountRequestHandler class</td></tr></table>&nbsp;
+<a href="#playerdismountrequesthandler-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_PacketHandler_Client_v168_PlayerDismountRequestHandler_HandlePacket">HandlePacket</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>ToString</td><td> (Inherited from Object.)</td></tr></table>&nbsp;
+<a href="#playerdismountrequesthandler-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_DOL_GS_PacketHandler_Client_v168">DOL.GS.PacketHandler.Client.v168 Namespace</a><br />

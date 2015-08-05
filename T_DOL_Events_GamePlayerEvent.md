@@ -1,0 +1,61 @@
+# GamePlayerEvent Class
+ 
+
+\[Missing <summary> documentation for "T:DOL.Events.GamePlayerEvent"\]
+
+
+## Inheritance Hierarchy
+System.Object<br />&nbsp;&nbsp;<a href="T_DOL_Events_DOLEvent">DOL.Events.DOLEvent</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_Events_GameObjectEvent">DOL.Events.GameObjectEvent</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_Events_GameLivingEvent">DOL.Events.GameLivingEvent</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DOL.Events.GamePlayerEvent<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GuildPlayerEvent">DOL.GS.GuildPlayerEvent</a><br />
+**Namespace:**&nbsp;<a href="N_DOL_Events">DOL.Events</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public class GamePlayerEvent : GameLivingEvent
+```
+
+**VB**<br />
+``` VB
+Public Class GamePlayerEvent
+	Inherits GameLivingEvent
+```
+
+**C++**<br />
+``` C++
+public ref class GamePlayerEvent : public GameLivingEvent
+```
+
+**F#**<br />
+``` F#
+type GamePlayerEvent =  
+    class
+        inherit GameLivingEvent
+    end
+```
+
+The GamePlayerEvent type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="M_DOL_Events_GamePlayerEvent__cctor">GamePlayerEvent</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_Events_GamePlayerEvent__ctor">GamePlayerEvent</a></td><td>
+Initializes a new instance of the GamePlayerEvent class</td></tr></table>&nbsp;
+<a href="#gameplayerevent-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_Events_DOLEvent_Name">Name</a></td><td> (Inherited from <a href="T_DOL_Events_DOLEvent">DOLEvent</a>.)</td></tr></table>&nbsp;
+<a href="#gameplayerevent-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_GamePlayerEvent_IsValidFor">IsValidFor</a></td><td> (Overrides <a href="M_DOL_Events_GameLivingEvent_IsValidFor">GameLivingEvent.IsValidFor(Object)</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_Events_DOLEvent_ToString">ToString</a></td><td> (Inherited from <a href="T_DOL_Events_DOLEvent">DOLEvent</a>.)</td></tr></table>&nbsp;
+<a href="#gameplayerevent-class">Back to Top</a>
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_AbortQuest">AbortQuest</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_AcceptGroup">AcceptGroup</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_AcceptQuest">AcceptQuest</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_BecomeML">BecomeML</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_CapturedKeepsChanged">CapturedKeepsChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_CapturedRelicsChanged">CapturedRelicsChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_CapturedTowersChanged">CapturedTowersChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_ChampionLevelUp">ChampionLevelUp</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_ChangeTarget">ChangeTarget</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_ContinueQuest">ContinueQuest</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_DeclineQuest">DeclineQuest</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_ExecuteCommand">ExecuteCommand</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_GameEntered">GameEntered</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_GiveItem">GiveItem</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_GiveMoney">GiveMoney</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsAlbionPlayersChanged">KillsAlbionPlayersChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsDragonChanged">KillsDragonChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsEpicBossChanged">KillsEpicBossChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsHiberniaPlayersChanged">KillsHiberniaPlayersChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsLegionChanged">KillsLegionChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsMidgardPlayersChanged">KillsMidgardPlayersChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsTotalDeathBlowsChanged">KillsTotalDeathBlowsChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsTotalPlayersChanged">KillsTotalPlayersChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_KillsTotalSoloChanged">KillsTotalSoloChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_LeaveGroup">LeaveGroup</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_LevelSecondStage">LevelSecondStage</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_LevelUp">LevelUp</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_Linkdeath">Linkdeath</a></td><td /></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_Events_DOLEvent_m_EventName">m_EventName</a></td><td> (Inherited from <a href="T_DOL_Events_DOLEvent">DOLEvent</a>.)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_ModelChanged">ModelChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_NextCraftingTierReached">NextCraftingTierReached</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_QuestRewardChosen">QuestRewardChosen</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_Quit">Quit</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_RegionChanged">RegionChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_Released">Released</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_Revive">Revive</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_RLLevelUp">RLLevelUp</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_RRLevelUp">RRLevelUp</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_StealthStateChanged">StealthStateChanged</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_SwimmingStatus">SwimmingStatus</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_UseAbility">UseAbility</a></td><td /></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_DOL_Events_GamePlayerEvent_UseSlot">UseSlot</a></td><td /></tr></table>&nbsp;
+<a href="#gameplayerevent-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_DOL_Events">DOL.Events Namespace</a><br />

@@ -1,0 +1,15 @@
+# Circle Properties
+ 
+
+The <a href="T_DOL_GS_Area_Circle">Area.Circle</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_CanBroadcast">CanBroadcast</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_CheckLOS">CheckLOS</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_Description">Description</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_DisplayMessage">DisplayMessage</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_ID">ID</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_IsSafeArea">IsSafeArea</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Area_Circle_Radius">Radius</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_Sound">Sound</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_TranslationId">TranslationId</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_AbstractArea_TranslationIdentifier">TranslationIdentifier</a></td><td> (Inherited from <a href="T_DOL_GS_AbstractArea">AbstractArea</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Area_Circle_X">X</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Area_Circle_Y">Y</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_Area_Circle_Z">Z</a></td><td /></tr></table>&nbsp;
+<a href="#circle-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Area_Circle">Area.Circle Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

@@ -1,0 +1,15 @@
+# CaptureMission Methods
+ 
+
+The <a href="T_DOL_GS_Quests_CaptureMission">CaptureMission</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_CaptureMission_ExpireMission">ExpireMission</a></td><td> (Overrides <a href="M_DOL_GS_Quests_AbstractMission_ExpireMission">AbstractMission.ExpireMission()</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_CaptureMission_FinishMission">FinishMission</a></td><td> (Overrides <a href="M_DOL_GS_Quests_AbstractMission_FinishMission">AbstractMission.FinishMission()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_AbstractMission_GetCustomProperty">GetCustomProperty</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractMission">AbstractMission</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_CaptureMission_Notify">Notify</a></td><td> (Overrides <a href="M_DOL_GS_Quests_AbstractMission_Notify">AbstractMission.Notify(DOLEvent, Object, EventArgs)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_AbstractMission_RemoveCustomProperty">RemoveCustomProperty</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractMission">AbstractMission</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_AbstractMission_SetCustomProperty">SetCustomProperty</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractMission">AbstractMission</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>ToString</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_Quests_AbstractMission_UpdateMission">UpdateMission</a></td><td> (Inherited from <a href="T_DOL_GS_Quests_AbstractMission">AbstractMission</a>.)</td></tr></table>&nbsp;
+<a href="#capturemission-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Quests_CaptureMission">CaptureMission Class</a><br /><a href="N_DOL_GS_Quests">DOL.GS.Quests Namespace</a><br />

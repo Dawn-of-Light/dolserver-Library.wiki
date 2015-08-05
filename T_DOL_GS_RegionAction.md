@@ -1,0 +1,64 @@
+# RegionAction Class
+ 
+
+\[Missing <summary> documentation for "T:DOL.GS.RegionAction"\]
+
+
+## Inheritance Hierarchy
+System.Object<br />&nbsp;&nbsp;<a href="T_DOL_GS_GameTimer">DOL.GS.GameTimer</a><br />&nbsp;&nbsp;&nbsp;&nbsp;DOL.GS.RegionAction<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#inheritance-hierarchy" />
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public abstract class RegionAction : GameTimer
+```
+
+**VB**<br />
+``` VB
+Public MustInherit Class RegionAction
+	Inherits GameTimer
+```
+
+**C++**<br />
+``` C++
+public ref class RegionAction abstract : public GameTimer
+```
+
+**F#**<br />
+``` F#
+[<AbstractClassAttribute>]
+type RegionAction =  
+    class
+        inherit GameTimer
+    end
+```
+
+The RegionAction type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_RegionAction__ctor">RegionAction</a></td><td>
+Initializes a new instance of the RegionAction class</td></tr></table>&nbsp;
+<a href="#regionaction-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameTimer_Interval">Interval</a></td><td> (Inherited from <a href="T_DOL_GS_GameTimer">GameTimer</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameTimer_IsAlive">IsAlive</a></td><td> (Inherited from <a href="T_DOL_GS_GameTimer">GameTimer</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameTimer_MaxInterval">MaxInterval</a></td><td> (Inherited from <a href="T_DOL_GS_GameTimer">GameTimer</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DOL_GS_GameTimer_TimeUntilElapsed">TimeUntilElapsed</a></td><td> (Inherited from <a href="T_DOL_GS_GameTimer">GameTimer</a>.)</td></tr></table>&nbsp;
+<a href="#regionaction-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>Equals</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>Finalize</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetHashCode</td><td> (Inherited from Object.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetType</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td>MemberwiseClone</td><td> (Inherited from Object.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_DOL_GS_GameTimer_OnTick">OnTick</a></td><td> (Inherited from <a href="T_DOL_GS_GameTimer">GameTimer</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_GameTimer_Start">Start</a></td><td> (Inherited from <a href="T_DOL_GS_GameTimer">GameTimer</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_GameTimer_Stop">Stop</a></td><td> (Inherited from <a href="T_DOL_GS_GameTimer">GameTimer</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DOL_GS_RegionAction_ToString">ToString</a></td><td> (Overrides <a href="M_DOL_GS_GameTimer_ToString">GameTimer.ToString()</a>.)</td></tr></table>&nbsp;
+<a href="#regionaction-class">Back to Top</a>
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_DOL_GS_RegionAction_m_actionSource">m_actionSource</a></td><td /></tr></table>&nbsp;
+<a href="#regionaction-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_DOL_GS">DOL.GS Namespace</a><br />
+
+## Inheritance HierarchySystem.Object<br />&nbsp;&nbsp;<a href="T_DOL_GS_GameTimer">DOL.GS.GameTimer</a><br />&nbsp;&nbsp;&nbsp;&nbsp;DOL.GS.RegionAction<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Effects_PulsingSpellEffect_SpellPulseAction">DOL.GS.Effects.PulsingSpellEffect.SpellPulseAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameBoatStableMaster_HorseRideAction">DOL.GS.GameBoatStableMaster.HorseRideAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameBoatStableMaster_MountHorseAction">DOL.GS.GameBoatStableMaster.MountHorseAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameDoor_CloseDoorAction">DOL.GS.GameDoor.CloseDoorAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameLiving_AttackAction">DOL.GS.GameLiving.AttackAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameLiving_WeaponOnTargetAction">DOL.GS.GameLiving.WeaponOnTargetAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameNPC_ArriveAtTargetAction">DOL.GS.GameNPC.ArriveAtTargetAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameNPC_RestoreHeadingAction">DOL.GS.GameNPC.RestoreHeadingAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameNPC_SpellAction">DOL.GS.GameNPC.SpellAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameNPC_WaypointDelayAction">DOL.GS.GameNPC.WaypointDelayAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GamePlayer_InvulnerabilityTimer">DOL.GS.GamePlayer.InvulnerabilityTimer</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GamePlayer_UncoverStealthAction">DOL.GS.GamePlayer.UncoverStealthAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameStableMaster_HorseRideAction">DOL.GS.GameStableMaster.HorseRideAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameStableMaster_MountHorseAction">DOL.GS.GameStableMaster.MountHorseAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_GameStaticItemTimed_RemoveItemAction">DOL.GS.GameStaticItemTimed.RemoveItemAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Keeps_HookpointTimer">DOL.GS.Keeps.HookpointTimer</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_CheckLOSResponseHandler_HandleCheckAction">DOL.GS.PacketHandler.Client.v168.CheckLOSResponseHandler.HandleCheckAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_DialogResponseHandler_DialogBoxResponseAction">DOL.GS.PacketHandler.Client.v168.DialogResponseHandler.DialogBoxResponseAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_DisbandFromGroupHandler_PlayerDisbandAction">DOL.GS.PacketHandler.Client.v168.DisbandFromGroupHandler.PlayerDisbandAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_DoorRequestHandler_ChangeDoorAction">DOL.GS.PacketHandler.Client.v168.DoorRequestHandler.ChangeDoorAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_HouseEnterLeaveHandler_EnterLeaveHouseAction">DOL.GS.PacketHandler.Client.v168.HouseEnterLeaveHandler.EnterLeaveHouseAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_InviteToGroupHandler_HandleGroupInviteAction">DOL.GS.PacketHandler.Client.v168.InviteToGroupHandler.HandleGroupInviteAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_ObjectInteractRequestHandler_InteractActionHandler">DOL.GS.PacketHandler.Client.v168.ObjectInteractRequestHandler.InteractActionHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PetWindowHandler_HandlePetCommandAction">DOL.GS.PacketHandler.Client.v168.PetWindowHandler.HandlePetCommandAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerAppraiseItemRequestHandler_AppraiseActionHandler">DOL.GS.PacketHandler.Client.v168.PlayerAppraiseItemRequestHandler.AppraiseActionHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerAttackRequestHandler_AttackRequestHandler">DOL.GS.PacketHandler.Client.v168.PlayerAttackRequestHandler.AttackRequestHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerCancelsEffectHandler_CancelEffectHandler">DOL.GS.PacketHandler.Client.v168.PlayerCancelsEffectHandler.CancelEffectHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerCancelsEffectHandler_CancelEffectHandler1110">DOL.GS.PacketHandler.Client.v168.PlayerCancelsEffectHandler.CancelEffectHandler1110</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerDismountRequestHandler_DismountRequestHandler">DOL.GS.PacketHandler.Client.v168.PlayerDismountRequestHandler.DismountRequestHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerGroundTargetHandler_ChangeGroundTargetHandler">DOL.GS.PacketHandler.Client.v168.PlayerGroundTargetHandler.ChangeGroundTargetHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerInitRequestHandler_PlayerInitRequestAction">DOL.GS.PacketHandler.Client.v168.PlayerInitRequestHandler.PlayerInitRequestAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerRegionChangeRequestHandler_RegionChangeRequestHandler">DOL.GS.PacketHandler.Client.v168.PlayerRegionChangeRequestHandler.RegionChangeRequestHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerSitRequestHandler_SitRequestHandler">DOL.GS.PacketHandler.Client.v168.PlayerSitRequestHandler.SitRequestHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_PlayerTargetHandler_ChangeTargetAction">DOL.GS.PacketHandler.Client.v168.PlayerTargetHandler.ChangeTargetAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_QuestRewardChosenHandler_QuestRewardChosenAction">DOL.GS.PacketHandler.Client.v168.QuestRewardChosenHandler.QuestRewardChosenAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_RemoveConcentrationEffectHandler_CancelEffectHandler">DOL.GS.PacketHandler.Client.v168.RemoveConcentrationEffectHandler.CancelEffectHandler</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_UseSkillHandler_UseSkillAction">DOL.GS.PacketHandler.Client.v168.UseSkillHandler.UseSkillAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_UseSlotHandler_UseSlotAction">DOL.GS.PacketHandler.Client.v168.UseSlotHandler.UseSlotAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_UseSpellHandler_UseSpellAction">DOL.GS.PacketHandler.Client.v168.UseSpellHandler.UseSpellAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_PacketHandler_Client_v168_WorldInitRequestHandler_WorldInitAction">DOL.GS.PacketHandler.Client.v168.WorldInitRequestHandler.WorldInitAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_SiegeTimer">DOL.GS.SiegeTimer</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Spells_ArrowSpellHandler_ArrowOnTargetAction">DOL.GS.Spells.ArrowSpellHandler.ArrowOnTargetAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Spells_BoltSpellHandler_BoltOnTargetAction">DOL.GS.Spells.BoltSpellHandler.BoltOnTargetAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Spells_BuffCheckAction">DOL.GS.Spells.BuffCheckAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Spells_EnduranceRegenSpellHandler_RangeCheckAction">DOL.GS.Spells.EnduranceRegenSpellHandler.RangeCheckAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Spells_FocusShellHandler_FSTimer">DOL.GS.Spells.FocusShellHandler.FSTimer</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Spells_StarsProc_BoltOnTargetAction">DOL.GS.Spells.StarsProc.BoltOnTargetAction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_DOL_GS_Spells_VampiirBoltSpellHandler_BoltOnTargetAction">DOL.GS.Spells.VampiirBoltSpellHandler.BoltOnTargetAction</a><br />

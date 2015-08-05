@@ -1,0 +1,40 @@
+# AcceptQuestTrigger.Unregister Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Quests.Triggers.AcceptQuestTrigger.Unregister"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_Quests_Triggers">DOL.GS.Quests.Triggers</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public override void Unregister()
+```
+
+**VB**<br />
+``` VB
+Public Overrides Sub Unregister
+```
+
+**C++**<br />
+``` C++
+public:
+virtual void Unregister() override
+```
+
+**F#**<br />
+``` F#
+abstract Unregister : unit -> unit 
+override Unregister : unit -> unit 
+```
+
+
+#### Implements
+<a href="M_DOL_GS_Behaviour_IBehaviourTrigger_Unregister">IBehaviourTrigger.Unregister()</a><br />
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Quests_Triggers_AcceptQuestTrigger">AcceptQuestTrigger Class</a><br /><a href="N_DOL_GS_Quests_Triggers">DOL.GS.Quests.Triggers Namespace</a><br />

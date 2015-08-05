@@ -1,0 +1,48 @@
+# Ability.Execute Method 
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.Ability.Execute(DOL.GS.GameLiving)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS">DOL.GS</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+public virtual void Execute(
+	GameLiving living
+)
+```
+
+**VB**<br />
+``` VB
+Public Overridable Sub Execute ( 
+	living As GameLiving
+)
+```
+
+**C++**<br />
+``` C++
+public:
+virtual void Execute(
+	GameLiving^ living
+)
+```
+
+**F#**<br />
+``` F#
+abstract Execute : 
+        living : GameLiving -> unit 
+override Execute : 
+        living : GameLiving -> unit 
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>living</dt><dd>Type: <a href="T_DOL_GS_GameLiving">DOL.GS.GameLiving</a><br />\[Missing <param name="living"/> documentation for "M:DOL.GS.Ability.Execute(DOL.GS.GameLiving)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_Ability">Ability Class</a><br /><a href="N_DOL_GS">DOL.GS Namespace</a><br />

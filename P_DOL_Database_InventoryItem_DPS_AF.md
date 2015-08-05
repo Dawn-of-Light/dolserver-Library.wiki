@@ -1,0 +1,45 @@
+# InventoryItem.DPS_AF Property 
+ 
+
+\[Missing <summary> documentation for "P:DOL.Database.InventoryItem.DPS_AF"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_Database">DOL.Database</a><br />**Assembly:**&nbsp;DOLDatabase (in DOLDatabase.dll) Version: 1.9.7.18691
+
+## Syntax
+
+**C#**<br />
+``` C#
+public virtual int DPS_AF { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Overridable Property DPS_AF As Integer
+	Get
+	Set
+```
+
+**C++**<br />
+``` C++
+public:
+virtual property int DPS_AF {
+	int get ();
+	void set (int value);
+}
+```
+
+**F#**<br />
+``` F#
+abstract DPS_AF : int with get, set
+override DPS_AF : int with get, set
+```
+
+
+#### Property Value
+Type: Int32
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_Database_InventoryItem">InventoryItem Class</a><br /><a href="N_DOL_Database">DOL.Database Namespace</a><br />

@@ -1,0 +1,54 @@
+# IPacketLib.SendModelAndSizeChange Method (GameObject, UInt16, Byte)
+ 
+
+\[Missing <summary> documentation for "M:DOL.GS.PacketHandler.IPacketLib.SendModelAndSizeChange(DOL.GS.GameObject,System.UInt16,System.Byte)"\]
+
+**Namespace:**&nbsp;<a href="N_DOL_GS_PacketHandler">DOL.GS.PacketHandler</a><br />**Assembly:**&nbsp;GameServer (in GameServer.dll) Version: 1.9.7.18692
+
+## Syntax
+
+**C#**<br />
+``` C#
+void SendModelAndSizeChange(
+	GameObject obj,
+	ushort newModel,
+	byte newSize
+)
+```
+
+**VB**<br />
+``` VB
+Sub SendModelAndSizeChange ( 
+	obj As GameObject,
+	newModel As UShort,
+	newSize As Byte
+)
+```
+
+**C++**<br />
+``` C++
+void SendModelAndSizeChange(
+	GameObject^ obj, 
+	unsigned short newModel, 
+	unsigned char newSize
+)
+```
+
+**F#**<br />
+``` F#
+abstract SendModelAndSizeChange : 
+        obj : GameObject * 
+        newModel : uint16 * 
+        newSize : byte -> unit 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>obj</dt><dd>Type: <a href="T_DOL_GS_GameObject">DOL.GS.GameObject</a><br />\[Missing <param name="obj"/> documentation for "M:DOL.GS.PacketHandler.IPacketLib.SendModelAndSizeChange(DOL.GS.GameObject,System.UInt16,System.Byte)"\]</dd><dt>newModel</dt><dd>Type: System.UInt16<br />\[Missing <param name="newModel"/> documentation for "M:DOL.GS.PacketHandler.IPacketLib.SendModelAndSizeChange(DOL.GS.GameObject,System.UInt16,System.Byte)"\]</dd><dt>newSize</dt><dd>Type: System.Byte<br />\[Missing <param name="newSize"/> documentation for "M:DOL.GS.PacketHandler.IPacketLib.SendModelAndSizeChange(DOL.GS.GameObject,System.UInt16,System.Byte)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DOL_GS_PacketHandler_IPacketLib">IPacketLib Interface</a><br /><a href="Overload_DOL_GS_PacketHandler_IPacketLib_SendModelAndSizeChange">SendModelAndSizeChange Overload</a><br /><a href="N_DOL_GS_PacketHandler">DOL.GS.PacketHandler Namespace</a><br />
